@@ -144,15 +144,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=southwestern christian"
   },
   {
-    "team_id": "sterling",
-    "team_name": "Sterling College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=sterling"
-  },
-  {
     "team_id": "clinton",
     "team_name": "Clinton College",
     "division": "DI",
@@ -160,6 +151,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=clinton"
+  },
+  {
+    "team_id": "sterling",
+    "team_name": "Sterling College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=sterling"
   },
   {
     "team_id": "judson",
@@ -540,15 +540,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=manhattan christian"
   },
   {
-    "team_id": "kuyper",
-    "team_name": "Kuyper College",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=kuyper"
-  },
-  {
     "team_id": "southwestern adventist",
     "team_name": "Southwestern Adventist University",
     "division": "DII",
@@ -556,6 +547,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=southwestern adventist"
+  },
+  {
+    "team_id": "kuyper",
+    "team_name": "Kuyper College",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=kuyper"
   },
   {
     "team_id": "maranatha baptist",
