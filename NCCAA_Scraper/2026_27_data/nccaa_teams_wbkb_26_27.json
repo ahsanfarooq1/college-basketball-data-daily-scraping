@@ -369,24 +369,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=trinity college of jacksonville"
   },
   {
-    "team_id": "arlington baptist",
-    "team_name": "Arlington Baptist University",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=arlington baptist"
-  },
-  {
-    "team_id": "central bible university",
-    "team_name": "Central Bible University",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=central bible university"
-  },
-  {
     "team_id": "faith baptist bible",
     "team_name": "Faith Baptist Bible College",
     "division": "DII",
@@ -412,6 +394,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=cbs - houston"
+  },
+  {
+    "team_id": "arlington baptist",
+    "team_name": "Arlington Baptist University",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=arlington baptist"
   },
   {
     "team_id": "great lakes christian",
@@ -450,6 +441,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=randall"
   },
   {
+    "team_id": "central bible university",
+    "team_name": "Central Bible University",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=central bible university"
+  },
+  {
     "team_id": "toccoa falls",
     "team_name": "University of Toccoa Falls",
     "division": "DII",
@@ -486,15 +486,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=barclay"
   },
   {
-    "team_id": "southeastern baptist",
-    "team_name": "Southeastern Baptist College",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=southeastern baptist"
-  },
-  {
     "team_id": "emmaus university",
     "team_name": "Emmaus University",
     "division": "DII",
@@ -502,6 +493,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=emmaus university"
+  },
+  {
+    "team_id": "southeastern baptist",
+    "team_name": "Southeastern Baptist College",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=southeastern baptist"
   },
   {
     "team_id": "north central",
