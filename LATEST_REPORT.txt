@@ -1,42 +1,44 @@
-ALERT REPORT  2026-11-29 16:56
+ALERT REPORT  2026-11-30 10:02
 ======================================================================
 STATUS: ALL CLEAR - no website structure change or bad output detected (NJCAA, NAIA, NCAA, NCCAA)
 
-DAILY SCRAPE REPORT  2026-11-29 16:56   (season 2026-27)
+DAILY SCRAPE REPORT  2026-11-30 10:02   (season 2026-27)
 ======================================================================
 
-[NJCAA]  OK  (16.4 min)
+[NJCAA]  OK  (16.5 min)
   Njcaa_Coach_Stats_mbkb_div1_2026-27.json
       teams with games : 179 -> 179  (+0)
-      team-games (GP)  : 1261 -> 1264  (+3)
-      players w/ games : 2242 -> 2242  (+0)
-      teams whose GP changed: 6
-      !! GP went DOWN for 1 team(s): Lake Region State College-ND 12->9
+      team-games (GP)  : 1264 -> 1279  (+15)
+      players w/ games : 2242 -> 2240  (-2)
+      teams whose GP changed: 19
+      !! GP went DOWN for 3 team(s): Roane State Community College 8->7, Southwestern Christian College 12->10, Three Rivers College 11->10
   Njcaa_Coach_Stats_mbkb_div2_2026-27.json
       teams with games : 151 -> 151  (+0)
-      team-games (GP)  : 958 -> 959  (+1)
-      players w/ games : 1928 -> 1928  (+0)
-      teams whose GP changed: 1
+      team-games (GP)  : 959 -> 976  (+17)
+      players w/ games : 1928 -> 1931  (+3)
+      teams whose GP changed: 14
   Njcaa_Coach_Stats_mbkb_div3_2026-27.json
       teams with games : 90 -> 90  (+0)
-      team-games (GP)  : 585 -> 585  (+0)
+      team-games (GP)  : 585 -> 587  (+2)
       players w/ games : 1215 -> 1215  (+0)
-      teams whose GP changed: 0
+      teams whose GP changed: 3
+      !! GP went DOWN for 1 team(s): Quincy College 8->7
   Njcaa_Coach_Stats_wbkb_div1_2026-27.json
       teams with games : 171 -> 171  (+0)
-      team-games (GP)  : 1138 -> 1141  (+3)
+      team-games (GP)  : 1141 -> 1158  (+17)
       players w/ games : 1909 -> 1909  (+0)
-      teams whose GP changed: 3
+      teams whose GP changed: 15
+      !! GP went DOWN for 2 team(s): McCook Community College 11->10, Phillips Community College of the University of Arkansas 9->7
   Njcaa_Coach_Stats_wbkb_div2_2026-27.json
       teams with games : 134 -> 134  (+0)
-      team-games (GP)  : 827 -> 829  (+2)
-      players w/ games : 1404 -> 1408  (+4)
-      teams whose GP changed: 2
+      team-games (GP)  : 829 -> 839  (+10)
+      players w/ games : 1408 -> 1408  (+0)
+      teams whose GP changed: 7
   Njcaa_Coach_Stats_wbkb_div3_2026-27.json
       teams with games : 69 -> 69  (+0)
-      team-games (GP)  : 366 -> 366  (+0)
+      team-games (GP)  : 366 -> 369  (+3)
       players w/ games : 590 -> 590  (+0)
-      teams whose GP changed: 0
+      teams whose GP changed: 3
   Njcaa_Women_Teams_d1_2026-2027.json: 183 -> 183 teams | partial 171->171 | none 12->12
         none -> partial: 0 team(s)
   Njcaa_Women_Teams_d2_2026-2027.json: 137 -> 137 teams | partial 134->134 | none 3->3
@@ -50,31 +52,31 @@ DAILY SCRAPE REPORT  2026-11-29 16:56   (season 2026-27)
   Njcaa_men_Teams_d3_2026-2027.json: 91 -> 91 teams | partial 90->90 | none 1->1
         none -> partial: 0 team(s)
 
-[NAIA]  OK  (0.0 min)
+[NAIA]  OK  (0.1 min)
   Naia_Coach_Stats_MBKB_2026_2027.json
       teams with games : 218 -> 218  (+0)
-      team-games (GP)  : 1779 -> 1778  (-1)
-      players w/ games : 3255 -> 3255  (+0)
-      teams whose GP changed: 1
-      !! GP went DOWN for 1 team(s): Pikeville (KY) 9->8
-      !! total GP decreased - check this output before using it
+      team-games (GP)  : 1778 -> 1800  (+22)
+      players w/ games : 3255 -> 3259  (+4)
+      teams whose GP changed: 22
   Naia_Coach_Stats_WBKB_2026_2027.json
-      teams with games : 229 -> 229  (+0)
-      team-games (GP)  : 1740 -> 1740  (+0)
-      players w/ games : 3047 -> 3047  (+0)
-      teams whose GP changed: 0
+      teams with games : 229 -> 227  (-2)
+      team-games (GP)  : 1740 -> 1746  (+6)
+      players w/ games : 3047 -> 3048  (+1)
+      teams whose GP changed: 8
+      !! teams that LOST data (2): Roosevelt (IL), Shawnee State
   naia_mens_teams_2026_27.json: 220 -> 220 teams | partial 218->218 | none 2->2
         none -> partial: 0 team(s)
-  naia_womens_teams_2026_27.json: 245 -> 245 teams | partial 229->229 | none 16->16
+  naia_womens_teams_2026_27.json: 245 -> 243 teams | partial 229->227 | none 16->16 | -2 removed
         none -> partial: 0 team(s)
+        removed: Roosevelt (IL), Shawnee State
 
-[NCAA]  OK  (3.0 min)
-  NCAA_Accumulated_Stats_MBB_D1_2026_2027.json: NEW file - 623 teams with games, 7776 players with games
-  NCAA_Accumulated_Stats_MBB_D2_2026_2027.json: NEW file - 480 teams with games, 5633 players with games
-  NCAA_Accumulated_Stats_MBB_D3_2026_2027.json: NEW file - 574 teams with games, 8264 players with games
-  NCAA_Accumulated_Stats_WBB_D1_2026_2027.json: NEW file - 586 teams with games, 7389 players with games
-  NCAA_Accumulated_Stats_WBB_D2_2026_2027.json: NEW file - 478 teams with games, 6126 players with games
-  NCAA_Accumulated_Stats_WBB_D3_2026_2027.json: NEW file - 536 teams with games, 7390 players with games
+[NCAA]  OK  (4.5 min)
+  NCAA_Accumulated_Stats_MBB_D1_2026_2027.json: NEW file - 626 teams with games, 7799 players with games
+  NCAA_Accumulated_Stats_MBB_D2_2026_2027.json: NEW file - 483 teams with games, 5676 players with games
+  NCAA_Accumulated_Stats_MBB_D3_2026_2027.json: NEW file - 575 teams with games, 8299 players with games
+  NCAA_Accumulated_Stats_WBB_D1_2026_2027.json: NEW file - 594 teams with games, 7493 players with games
+  NCAA_Accumulated_Stats_WBB_D2_2026_2027.json: NEW file - 480 teams with games, 6163 players with games
+  NCAA_Accumulated_Stats_WBB_D3_2026_2027.json: NEW file - 539 teams with games, 7444 players with games
   NCAA_Men_Teams_D1_2026-27.json: 365 -> 365 teams | partial 365->365 | none 0->0
         none -> partial: 0 team(s)
   NCAA_Men_Teams_D2_2026-27.json: 295 -> 295 teams | partial 286->286 | none 9->9
@@ -91,9 +93,9 @@ DAILY SCRAPE REPORT  2026-11-29 16:56   (season 2026-27)
 [NCCAA]  OK  (1.6 min)
   NCCAA_Stats_MBB_DI_2026_2027.json
       teams with games : 38 -> 38  (+0)
-      team-games (GP)  : 248 -> 248  (+0)
-      players w/ games : 638 -> 638  (+0)
-      teams whose GP changed: 0
+      team-games (GP)  : 248 -> 257  (+9)
+      players w/ games : 638 -> 640  (+2)
+      teams whose GP changed: 5
   NCCAA_Stats_MBB_DII_2026_2027.json
       teams with games : 36 -> 36  (+0)
       team-games (GP)  : 222 -> 222  (+0)
@@ -101,9 +103,9 @@ DAILY SCRAPE REPORT  2026-11-29 16:56   (season 2026-27)
       teams whose GP changed: 0
   NCCAA_Stats_WBB_DI_2026_2027.json
       teams with games : 37 -> 37  (+0)
-      team-games (GP)  : 239 -> 239  (+0)
-      players w/ games : 492 -> 492  (+0)
-      teams whose GP changed: 0
+      team-games (GP)  : 239 -> 244  (+5)
+      players w/ games : 492 -> 493  (+1)
+      teams whose GP changed: 2
   NCCAA_Stats_WBB_DII_2026_2027.json
       teams with games : 27 -> 27  (+0)
       team-games (GP)  : 137 -> 137  (+0)

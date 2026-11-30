@@ -207,15 +207,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=champion christian"
   },
   {
-    "team_id": "columbia international",
-    "team_name": "Columbia International University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=columbia international"
-  },
-  {
     "team_id": "northwestern",
     "team_name": "University of Northwestern",
     "division": "DI",
@@ -232,6 +223,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=roberts wesleyan"
+  },
+  {
+    "team_id": "columbia international",
+    "team_name": "Columbia International University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=columbia international"
   },
   {
     "team_id": "azusa pacific",
@@ -288,15 +288,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=warner"
   },
   {
-    "team_id": "lancaster bible",
-    "team_name": "Lancaster Bible College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=lancaster bible"
-  },
-  {
     "team_id": "central christian (kan.)",
     "team_name": "Central Christian College (Kan.)",
     "division": "DI",
@@ -304,6 +295,15 @@
     "season": "2026-27",
     "dual_division": null,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=central christian (kan.)"
+  },
+  {
+    "team_id": "lancaster bible",
+    "team_name": "Lancaster Bible College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=lancaster bible"
   },
   {
     "team_id": "fort lauderdale",
