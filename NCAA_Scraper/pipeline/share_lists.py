@@ -37,6 +37,19 @@ MIN_OFFICIAL_TEAMS = 100          # every real division has 200+; below this the
 SEED_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "seed_official")
 
 
+def _alias(name):
+    """Published-name alias (NCAA_Scraper/team_name_aliases.json). Never raises: on any problem the name is unchanged."""
+    try:
+        import sys
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        if root not in sys.path:
+            sys.path.insert(0, root)
+        from ncaa_aliases import alias
+        return alias(name)
+    except Exception:
+        return name
+
+
 def _load(path, default=None):
     if not os.path.exists(path):
         return default
@@ -170,7 +183,10 @@ def build_all(year, ddir, out_dir, combos):
                                             "data_availablity": "partial" if name in has_players else "none"}
             in_registry_names.add(name)
         for div in (1, 2, 3):
-            lst = sorted(buckets[div].values(), key=lambda t: t["team_name"])
+            # display aliases (team_name_aliases.json) are applied ONLY here, after the partial/none status was
+            # worked out from the original NCAA names, so the status logic above cannot be affected.
+            lst = sorted(({**t, "team_name": _alias(t["team_name"])} for t in buckets[div].values()),
+                         key=lambda t: t["team_name"])
             fname = f"NCAA_{SPORT_LABEL[sport]}_Teams_D{div}_{season_label}.json"
             _save(os.path.join(out_dir, fname), lst, indent=2)
             p = sum(t["data_availablity"] == "partial" for t in lst)

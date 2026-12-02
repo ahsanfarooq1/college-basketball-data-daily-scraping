@@ -1,0 +1,4 @@
+{
+  "_comment": "NCAA team display-name aliases: {\"<name exactly as NCAA sends it>\": \"<name we publish>\"}. Applied ONLY to the published output (NCAA_Accumulated_Stats_*, the team lists and the multi-season team lists). Scraping/matching still uses the original NCAA name. See README.md, section 'Team name aliases'. Client request: show Sewanee as 'University of the South (Sewanee)' everywhere.",
+  "University of the South": "University of the South (Sewanee)"
+}

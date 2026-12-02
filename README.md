@@ -21,3 +21,11 @@ Runs **every day on GitHub Actions** (no laptop needed): NJCAA, NAIA, NCAA, NCCA
 `python pull_from_github.py` downloads this repo and overwrites the local `26-27 College Data/` files of NAIA, NCAA, NJCAA and NCCAA
 (`--dry-run` to preview, `--backup` to keep old copies, `--only naia,ncaa` to limit). NWAC is not touched.
 Needs only Python 3 - no login, the repo is public.
+
+## NCAA team name aliases (client request) - do not remove
+
+Sewanee is published as **`University of the South (Sewanee)`** (NCAA itself sends `University of the South`), in the NCAA
+stats files and the NCAA team lists. The mapping is `NCAA_Scraper/team_name_aliases.json` (read by `ncaa_aliases.py`) and is
+applied only when the output files are written (`ncaa_accumulation.py`, `pipeline/share_lists.py`); scraping and the
+partial/none logic keep using NCAA's original name. Do not rename the team by hand or delete the alias file - the next daily
+run would write the NCAA name back. To add another alias, add one `"<NCAA name>": "<published name>"` line to the JSON file.

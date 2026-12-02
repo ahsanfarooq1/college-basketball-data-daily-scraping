@@ -4,6 +4,7 @@ import re
 import sys
 from collections import defaultdict
 import glob
+from ncaa_aliases import alias
 
 def safe_float(value):
     """Safely convert value to float, handling strings with minutes:seconds or percentages."""
@@ -182,8 +183,8 @@ def process_ncaa_file(input_file, output_file, skip_empty=True):
     final_output_list = []
     
     for t_id, t_data in all_teams_data.items():
-        team_name = t_data['team_name']
-        
+        team_name = alias(t_data['team_name'])      # display alias only (team_name_aliases.json); matching above used the NCAA name
+
         def format_record(name, acc, record_type):
             gp = acc['GP']
             gp_calc = gp if gp > 0 else 1
