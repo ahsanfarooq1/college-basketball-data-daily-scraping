@@ -63,42 +63,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=houghton"
   },
   {
-    "team_id": "paine",
-    "team_name": "Paine College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=paine"
-  },
-  {
-    "team_id": "bethel",
-    "team_name": "Bethel University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=bethel"
-  },
-  {
-    "team_id": "cedarville",
-    "team_name": "Cedarville University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=cedarville"
-  },
-  {
-    "team_id": "mission",
-    "team_name": "Mission University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=mission"
-  },
-  {
     "team_id": "malone",
     "team_name": "Malone University",
     "division": "DI",
@@ -108,13 +72,13 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=malone"
   },
   {
-    "team_id": "nelson",
-    "team_name": "Nelson University",
+    "team_id": "paine",
+    "team_name": "Paine College",
     "division": "DI",
     "sport": "wbkb",
     "season": "2026-27",
     "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=nelson"
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=paine"
   },
   {
     "team_id": "kentucky christian",
@@ -126,13 +90,40 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=kentucky christian"
   },
   {
-    "team_id": "asbury",
-    "team_name": "Asbury University",
+    "team_id": "bethel",
+    "team_name": "Bethel University",
     "division": "DI",
     "sport": "wbkb",
     "season": "2026-27",
     "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=asbury"
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=bethel"
+  },
+  {
+    "team_id": "mission",
+    "team_name": "Mission University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=mission"
+  },
+  {
+    "team_id": "nelson",
+    "team_name": "Nelson University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=nelson"
+  },
+  {
+    "team_id": "cedarville",
+    "team_name": "Cedarville University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=cedarville"
   },
   {
     "team_id": "southwestern christian",
@@ -144,13 +135,13 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=southwestern christian"
   },
   {
-    "team_id": "clinton",
-    "team_name": "Clinton College",
+    "team_id": "asbury",
+    "team_name": "Asbury University",
     "division": "DI",
     "sport": "wbkb",
     "season": "2026-27",
     "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=clinton"
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=asbury"
   },
   {
     "team_id": "sterling",
@@ -160,6 +151,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=sterling"
+  },
+  {
+    "team_id": "clinton",
+    "team_name": "Clinton College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=clinton"
   },
   {
     "team_id": "judson",
