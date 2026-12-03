@@ -171,6 +171,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=columbia international"
   },
   {
+    "team_id": "warner",
+    "team_name": "Warner University",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=warner"
+  },
+  {
     "team_id": "ouaz",
     "team_name": "OUAZ",
     "division": "DI",
@@ -189,24 +198,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=justice"
   },
   {
-    "team_id": "houghton",
-    "team_name": "Houghton University",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=houghton"
-  },
-  {
-    "team_id": "warner",
-    "team_name": "Warner University",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=warner"
-  },
-  {
     "team_id": "campbellsville",
     "team_name": "Campbellsville University",
     "division": "DI",
@@ -214,6 +205,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=campbellsville"
+  },
+  {
+    "team_id": "houghton",
+    "team_name": "Houghton University",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=houghton"
   },
   {
     "team_id": "judson",
@@ -261,13 +261,13 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=asbury"
   },
   {
-    "team_id": "ecclesia",
-    "team_name": "Ecclesia College",
+    "team_id": "ohio christian",
+    "team_name": "Ohio Christian University",
     "division": "DI",
     "sport": "mbkb",
     "season": "2026-27",
     "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=ecclesia"
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=ohio christian"
   },
   {
     "team_id": "northwestern",
@@ -297,15 +297,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=clinton"
   },
   {
-    "team_id": "ohio christian",
-    "team_name": "Ohio Christian University",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=ohio christian"
-  },
-  {
     "team_id": "paine",
     "team_name": "Paine College",
     "division": "DI",
@@ -322,6 +313,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=virginia lynchburg"
+  },
+  {
+    "team_id": "ecclesia",
+    "team_name": "Ecclesia College",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=ecclesia"
   },
   {
     "team_id": "roberts wesleyan",
@@ -405,15 +405,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=pensacola christian"
   },
   {
-    "team_id": "welch",
-    "team_name": "Welch College",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=welch"
-  },
-  {
     "team_id": "manhattan christian",
     "team_name": "Manhattan Christian College",
     "division": "DII",
@@ -477,6 +468,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=emmaus university"
   },
   {
+    "team_id": "welch",
+    "team_name": "Welch College",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=welch"
+  },
+  {
     "team_id": "randall",
     "team_name": "Randall University",
     "division": "DII",
@@ -484,6 +484,24 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=randall"
+  },
+  {
+    "team_id": "ozark christian",
+    "team_name": "Ozark Christian College",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=ozark christian"
+  },
+  {
+    "team_id": "union adventist university",
+    "team_name": "Union Adventist University",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=union adventist university"
   },
   {
     "team_id": "cbs - houston",
@@ -549,15 +567,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=grace christian"
   },
   {
-    "team_id": "union adventist university",
-    "team_name": "Union Adventist University",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=union adventist university"
-  },
-  {
     "team_id": "kuyper",
     "team_name": "Kuyper College",
     "division": "DII",
@@ -565,15 +574,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=kuyper"
-  },
-  {
-    "team_id": "ozark christian",
-    "team_name": "Ozark Christian College",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=ozark christian"
   },
   {
     "team_id": "boyce",
