@@ -108,15 +108,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=mission"
   },
   {
-    "team_id": "nelson",
-    "team_name": "Nelson University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=nelson"
-  },
-  {
     "team_id": "cedarville",
     "team_name": "Cedarville University",
     "division": "DI",
@@ -124,6 +115,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=cedarville"
+  },
+  {
+    "team_id": "nelson",
+    "team_name": "Nelson University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=nelson"
   },
   {
     "team_id": "southwestern christian",
@@ -198,15 +198,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=wayland baptist"
   },
   {
-    "team_id": "greenville",
-    "team_name": "Greenville University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=greenville"
-  },
-  {
     "team_id": "champion christian",
     "team_name": "Champion Christian College",
     "division": "DI",
@@ -225,6 +216,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ohio christian"
   },
   {
+    "team_id": "alice lloyd",
+    "team_name": "Alice Lloyd College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": true,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=alice lloyd"
+  },
+  {
     "team_id": "azusa pacific",
     "team_name": "Azusa Pacific University",
     "division": "DI",
@@ -232,6 +232,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=azusa pacific"
+  },
+  {
+    "team_id": "greenville",
+    "team_name": "Greenville University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=greenville"
   },
   {
     "team_id": "columbia international",
@@ -243,13 +252,13 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=columbia international"
   },
   {
-    "team_id": "alice lloyd",
-    "team_name": "Alice Lloyd College",
+    "team_id": "naic",
+    "team_name": "Nelson University American Indian College",
     "division": "DI",
     "sport": "wbkb",
     "season": "2026-27",
-    "dual_division": true,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=alice lloyd"
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=naic"
   },
   {
     "team_id": "roberts wesleyan",
@@ -259,15 +268,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=roberts wesleyan"
-  },
-  {
-    "team_id": "naic",
-    "team_name": "Nelson University American Indian College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=naic"
   },
   {
     "team_id": "redeemer",
@@ -387,15 +387,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=faith baptist bible"
   },
   {
-    "team_id": "bob jones",
-    "team_name": "Bob Jones University",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=bob jones"
-  },
-  {
     "team_id": "cbs - houston",
     "team_name": "College of Biblical Studies - Houston",
     "division": "DII",
@@ -414,6 +405,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=arlington baptist"
   },
   {
+    "team_id": "crown",
+    "team_name": "Crown College",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=crown"
+  },
+  {
     "team_id": "great lakes christian",
     "team_name": "Great Lakes Christian College",
     "division": "DII",
@@ -423,13 +423,13 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=great lakes christian"
   },
   {
-    "team_id": "crown",
-    "team_name": "Crown College",
+    "team_id": "bob jones",
+    "team_name": "Bob Jones University",
     "division": "DII",
     "sport": "wbkb",
     "season": "2026-27",
     "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=crown"
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=bob jones"
   },
   {
     "team_id": "dallas christian",
@@ -504,15 +504,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=southeastern baptist"
   },
   {
-    "team_id": "barclay",
-    "team_name": "Barclay College",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=barclay"
-  },
-  {
     "team_id": "north central",
     "team_name": "North Central University",
     "division": "DII",
@@ -520,6 +511,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=north central"
+  },
+  {
+    "team_id": "barclay",
+    "team_name": "Barclay College",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=barclay"
   },
   {
     "team_id": "simmons ky",
