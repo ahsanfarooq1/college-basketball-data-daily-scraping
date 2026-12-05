@@ -36,15 +36,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=col. of ozarks"
   },
   {
-    "team_id": "ecclesia",
-    "team_name": "Ecclesia College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ecclesia"
-  },
-  {
     "team_id": "grace",
     "team_name": "Grace College",
     "division": "DI",
@@ -52,6 +43,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=grace"
+  },
+  {
+    "team_id": "ecclesia",
+    "team_name": "Ecclesia College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ecclesia"
   },
   {
     "team_id": "malone",
@@ -189,15 +189,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=northwestern"
   },
   {
-    "team_id": "wayland baptist",
-    "team_name": "Wayland Baptist University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=wayland baptist"
-  },
-  {
     "team_id": "champion christian",
     "team_name": "Champion Christian College",
     "division": "DI",
@@ -268,6 +259,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=roberts wesleyan"
+  },
+  {
+    "team_id": "wayland baptist",
+    "team_name": "Wayland Baptist University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=wayland baptist"
   },
   {
     "team_id": "redeemer",

@@ -45,6 +45,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=redeemer"
   },
   {
+    "team_id": "naic",
+    "team_name": "Nelson University American Indian College",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=naic"
+  },
+  {
     "team_id": "nelson",
     "team_name": "Nelson University",
     "division": "DI",
@@ -72,13 +81,13 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=alice lloyd"
   },
   {
-    "team_id": "naic",
-    "team_name": "Nelson University American Indian College",
+    "team_id": "wayland baptist",
+    "team_name": "Wayland Baptist University",
     "division": "DI",
     "sport": "mbkb",
     "season": "2026-27",
     "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=naic"
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=wayland baptist"
   },
   {
     "team_id": "cedarville",
@@ -97,24 +106,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=mission"
-  },
-  {
-    "team_id": "wayland baptist",
-    "team_name": "Wayland Baptist University",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=wayland baptist"
-  },
-  {
-    "team_id": "col. of ozarks",
-    "team_name": "College of the Ozarks",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=col. of ozarks"
   },
   {
     "team_id": "sterling",
@@ -160,6 +151,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=columbia international"
+  },
+  {
+    "team_id": "col. of ozarks",
+    "team_name": "College of the Ozarks",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=col. of ozarks"
   },
   {
     "team_id": "warner",
@@ -351,15 +351,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=azusa pacific"
   },
   {
-    "team_id": "faith baptist bible",
-    "team_name": "Faith Baptist Bible College",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=faith baptist bible"
-  },
-  {
     "team_id": "bob jones",
     "team_name": "Bob Jones University",
     "division": "DII",
@@ -376,6 +367,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=spurgeon"
+  },
+  {
+    "team_id": "faith baptist bible",
+    "team_name": "Faith Baptist Bible College",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=faith baptist bible"
   },
   {
     "team_id": "manhattan christian",
@@ -531,13 +531,13 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=crown"
   },
   {
-    "team_id": "moody bible",
-    "team_name": "Moody Bible Institute",
+    "team_id": "boyce",
+    "team_name": "Boyce College",
     "division": "DII",
     "sport": "mbkb",
     "season": "2026-27",
     "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=moody bible"
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=boyce"
   },
   {
     "team_id": "grace christian",
@@ -547,6 +547,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=grace christian"
+  },
+  {
+    "team_id": "moody bible",
+    "team_name": "Moody Bible Institute",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=moody bible"
   },
   {
     "team_id": "kuyper",
@@ -565,15 +574,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=union adventist university"
-  },
-  {
-    "team_id": "boyce",
-    "team_name": "Boyce College",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=boyce"
   },
   {
     "team_id": "southwestern adventist",
@@ -630,15 +630,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=arlington baptist"
   },
   {
-    "team_id": "appalachian bible",
-    "team_name": "Appalachian Bible College",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=appalachian bible"
-  },
-  {
     "team_id": "southeastern baptist",
     "team_name": "Southeastern Baptist College",
     "division": "DII",
@@ -655,6 +646,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=north central"
+  },
+  {
+    "team_id": "appalachian bible",
+    "team_name": "Appalachian Bible College",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=appalachian bible"
   },
   {
     "team_id": "oak hills christian",
