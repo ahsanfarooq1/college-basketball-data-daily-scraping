@@ -414,6 +414,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=buf"
   },
   {
+    "team_id": "dallas christian",
+    "team_name": "Dallas Christian College",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": true,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=dallas christian"
+  },
+  {
     "team_id": "toccoa falls",
     "team_name": "University of Toccoa Falls",
     "division": "DII",
@@ -439,15 +448,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=emmaus university"
-  },
-  {
-    "team_id": "dallas christian",
-    "team_name": "Dallas Christian College",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": true,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=dallas christian"
   },
   {
     "team_id": "trinity college of jacksonville",
