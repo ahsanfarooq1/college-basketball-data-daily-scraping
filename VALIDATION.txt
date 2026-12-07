@@ -11,5 +11,5 @@ WARNINGS: 12
   ! Njcaa_Coach_Stats_wbkb_div2_2026-27.json: 11 players with more GP than their team (e.g. Johnson County/Anonda Ford 10>8, Johnson County/Jakayla Davis 10>8, Johnson County/Cammi Unruh 10>8)
   ! Njcaa_Coach_Stats_wbkb_div2_2026-27.json: 5 teams have GP but 0 points (e.g. Enterprise State Community College, Guilford Technical Community College, Harper College)
   ! Njcaa_Coach_Stats_wbkb_div1_2026-27.json: 8 players with more GP than their team (e.g. Tyler Junior College/Zia Willet 9>8, Tyler Junior College/Savanna Barnes 9>8, Tyler Junior College/Preston Young 9>8)
-  ! Njcaa_Coach_Stats_wbkb_div1_2026-27.json: 7 teams have GP but 0 points (e.g. Albany Technical College, Bryant & Stratton College - Ohio, Butler Community College-KS)
+  ! Njcaa_Coach_Stats_wbkb_div1_2026-27.json: 6 teams have GP but 0 points (e.g. Albany Technical College, Bryant & Stratton College - Ohio, Butler Community College-KS)
 RESULT: PASS (no blocking errors)
