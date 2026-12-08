@@ -148,7 +148,10 @@ def build_all(year, ddir, out_dir, combos):
                 for r in g.get("results", []):
                     if r.get("team_short") and r.get("team_name"):
                         short2full.setdefault(r["team_short"], r["team_name"])
-                    if r.get("players"):
+                    ts = r.get("team_stats") or {}
+                    # player rows, or (NCAA posted only the team line) a real team line -> the accumulation
+                    # fills the team total from it, so the team has data ("partial")
+                    if r.get("players") or float(ts.get("points") or 0) > 0:
                         has_players.add(r["team_name"])
 
         conf_votes = collections.defaultdict(collections.Counter)
