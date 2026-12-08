@@ -87,9 +87,28 @@ def process_ncaa_file(input_file, output_file, skip_empty=True):
             # or sum players. Let's sum players to ensure consistency 
             # with individual player records.
             # But we increment the team's GP (Games Played) once per contest.
-            season_t['GP'] += 1
-
             players = team_info.get('players', [])
+
+            # NCAA sometimes posts a box score with NO player rows for one team (only the team line).
+            # Then use the team's own team_stats for the TEAM total (players stay absent; Min/MPG stay 0).
+            ts = team_info.get('team_stats') or {}
+            if not players:
+                if safe_float(ts.get('points')) <= 0 and safe_float(ts.get('fieldGoalsAttempted')) <= 0:
+                    continue  # no player rows and no team line either: nothing to count
+                cnt0 = lambda v: max(0.0, safe_float(v))
+                t_fgm, t_fga = cnt0(ts.get('fieldGoalsMade')), cnt0(ts.get('fieldGoalsAttempted'))
+                t_3pm, t_3pa = cnt0(ts.get('threePointsMade')), cnt0(ts.get('threePointsAttempted'))
+                t_reb, t_oreb = cnt0(ts.get('totalRebounds')), cnt0(ts.get('offensiveRebounds'))
+                season_t['Pts'] += cnt0(ts.get('points'))
+                season_t['FGM'] += t_fgm; season_t['FGA'] += t_fga
+                season_t['3PM'] += t_3pm; season_t['3PA'] += t_3pa
+                season_t['FTM'] += cnt0(ts.get('freeThrowsMade')); season_t['FTA'] += cnt0(ts.get('freeThrowsAttempted'))
+                season_t['2FGM'] += t_fgm - t_3pm; season_t['2FGA'] += t_fga - t_3pa
+                season_t['OReb'] += t_oreb; season_t['DReb'] += t_reb - t_oreb; season_t['Reb'] += t_reb
+                season_t['Ast'] += cnt0(ts.get('assists')); season_t['Stl'] += cnt0(ts.get('steals'))
+                season_t['Blk'] += cnt0(ts.get('blockedShots')); season_t['TO'] += cnt0(ts.get('turnovers'))
+                season_t['PF'] += cnt0(ts.get('personalFouls'))
+            season_t['GP'] += 1
             for p in players:
                 first = p.get('firstName', '')
                 last = p.get('lastName', '')
