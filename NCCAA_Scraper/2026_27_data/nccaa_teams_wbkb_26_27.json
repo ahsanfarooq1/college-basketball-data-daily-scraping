@@ -63,6 +63,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=paine"
   },
   {
+    "team_id": "houghton",
+    "team_name": "Houghton University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=houghton"
+  },
+  {
     "team_id": "kentucky christian",
     "team_name": "Kentucky Christian University",
     "division": "DI",
@@ -79,15 +88,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=mission"
-  },
-  {
-    "team_id": "houghton",
-    "team_name": "Houghton University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=houghton"
   },
   {
     "team_id": "nelson",
@@ -198,15 +198,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=champion christian"
   },
   {
-    "team_id": "ohio christian",
-    "team_name": "Ohio Christian University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ohio christian"
-  },
-  {
     "team_id": "alice lloyd",
     "team_name": "Alice Lloyd College",
     "division": "DI",
@@ -214,6 +205,15 @@
     "season": "2026-27",
     "dual_division": true,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=alice lloyd"
+  },
+  {
+    "team_id": "ohio christian",
+    "team_name": "Ohio Christian University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ohio christian"
   },
   {
     "team_id": "azusa pacific",
@@ -405,6 +405,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=cbs - houston"
   },
   {
+    "team_id": "dallas christian",
+    "team_name": "Dallas Christian College",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": true,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=dallas christian"
+  },
+  {
     "team_id": "great lakes christian",
     "team_name": "Great Lakes Christian College",
     "division": "DII",
@@ -421,15 +430,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=crown"
-  },
-  {
-    "team_id": "dallas christian",
-    "team_name": "Dallas Christian College",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": true,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=dallas christian"
   },
   {
     "team_id": "bob jones",

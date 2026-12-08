@@ -1,15 +1,13 @@
 ERRORS: 0
-WARNINGS: 12
-  ! NCAA_Accumulated_Stats_MBB_D2_2026_2027.json: 86 teams have GP but 0 points (e.g. Jessup University, Evergreen St., Lyon College)
-  ! NCAA_Accumulated_Stats_MBB_D1_2026_2027.json: 82 teams have GP but 0 points (e.g. North American, Notre Dame of Maryland University, New College (FL))
-  ! NCAA_Accumulated_Stats_MBB_D3_2026_2027.json: 31 teams have GP but 0 points (e.g. Notre Dame of Maryland University, Lyon College, Regent University)
-  ! Njcaa_Coach_Stats_wbkb_div3_2026-27.json: 5 teams have GP but 0 points (e.g. Bergen Community College, Community College of Philadelphia, Delaware County Community College)
-  ! Njcaa_Coach_Stats_mbkb_div1_2026-27.json: 3 teams have GP but 0 points (e.g. Chattanooga State Community College, Malcolm X College, Salt Lake Community College)
-  ! Njcaa_Coach_Stats_mbkb_div3_2026-27.json: 3 teams have GP but 0 points (e.g. Bunker Hill Community College, Camp Community College, Dallas College - Cedar Valley)
+WARNINGS: 10
   ! Njcaa_Coach_Stats_mbkb_div2_2026-27.json: 21 players with more GP than their team (e.g. Northeast Community College/Ryan Huston 3>2, Northeast Community College/Cooper Harris 3>2, Northeast Community College/Coriahnn Gallatin 3>2)
-  ! Njcaa_Coach_Stats_mbkb_div2_2026-27.json: 4 teams have GP but 0 points (e.g. Chesapeake College, Delta College, Harper College)
-  ! Njcaa_Coach_Stats_wbkb_div2_2026-27.json: 11 players with more GP than their team (e.g. Johnson County/Anonda Ford 10>8, Johnson County/Jakayla Davis 10>8, Johnson County/Cammi Unruh 10>8)
-  ! Njcaa_Coach_Stats_wbkb_div2_2026-27.json: 5 teams have GP but 0 points (e.g. Enterprise State Community College, Guilford Technical Community College, Harper College)
+  ! Njcaa_Coach_Stats_mbkb_div2_2026-27.json: 4 teams have GP but 0 points (e.g. Delta College, Harper College, Jamestown Community College)
+  ! Njcaa_Coach_Stats_wbkb_div3_2026-27.json: 5 teams have GP but 0 points (e.g. Bergen Community College, Community College of Philadelphia, Delaware County Community College)
+  ! Njcaa_Coach_Stats_mbkb_div1_2026-27.json: 7 players with more GP than their team (e.g. Kennedy-King College/LaTrell Wright 9>8, Kennedy-King College/Aaron McClure 9>8, Kennedy-King College/Devin Sanders 9>8)
+  ! Njcaa_Coach_Stats_mbkb_div1_2026-27.json: 3 teams have GP but 0 points (e.g. Chattanooga State Community College, Malcolm X College, Salt Lake Community College)
   ! Njcaa_Coach_Stats_wbkb_div1_2026-27.json: 8 players with more GP than their team (e.g. Tyler Junior College/Zia Willet 9>8, Tyler Junior College/Savanna Barnes 9>8, Tyler Junior College/Preston Young 9>8)
   ! Njcaa_Coach_Stats_wbkb_div1_2026-27.json: 6 teams have GP but 0 points (e.g. Albany Technical College, Bryant & Stratton College - Ohio, Butler Community College-KS)
+  ! Njcaa_Coach_Stats_wbkb_div2_2026-27.json: 11 players with more GP than their team (e.g. Johnson County/Anonda Ford 10>8, Johnson County/Jakayla Davis 10>8, Johnson County/Cammi Unruh 10>8)
+  ! Njcaa_Coach_Stats_wbkb_div2_2026-27.json: 6 teams have GP but 0 points (e.g. Chattahoochee Valley Community College, Enterprise State Community College, Guilford Technical Community College)
+  ! Njcaa_Coach_Stats_mbkb_div3_2026-27.json: 3 teams have GP but 0 points (e.g. Bunker Hill Community College, Camp Community College, Dallas College - Cedar Valley)
 RESULT: PASS (no blocking errors)
