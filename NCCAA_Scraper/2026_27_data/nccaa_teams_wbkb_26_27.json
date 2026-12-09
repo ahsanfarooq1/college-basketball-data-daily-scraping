@@ -9,15 +9,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=campbellsville"
   },
   {
-    "team_id": "kansas christian",
-    "team_name": "Kansas Christian College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=kansas christian"
-  },
-  {
     "team_id": "ouaz",
     "team_name": "OUAZ",
     "division": "DI",
@@ -52,6 +43,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ecclesia"
+  },
+  {
+    "team_id": "kansas christian",
+    "team_name": "Kansas Christian College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=kansas christian"
   },
   {
     "team_id": "houghton",
@@ -396,15 +396,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=randall"
   },
   {
-    "team_id": "cbs - houston",
-    "team_name": "College of Biblical Studies - Houston",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=cbs - houston"
-  },
-  {
     "team_id": "dallas christian",
     "team_name": "Dallas Christian College",
     "division": "DII",
@@ -439,6 +430,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=bob jones"
+  },
+  {
+    "team_id": "cbs - houston",
+    "team_name": "College of Biblical Studies - Houston",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=cbs - houston"
   },
   {
     "team_id": "toccoa falls",
