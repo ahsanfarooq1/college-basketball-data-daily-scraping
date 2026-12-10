@@ -108,15 +108,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=kentucky christian"
   },
   {
-    "team_id": "sterling",
-    "team_name": "Sterling College",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=sterling"
-  },
-  {
     "team_id": "justice",
     "team_name": "Justice University",
     "division": "DI",
@@ -124,6 +115,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=justice"
+  },
+  {
+    "team_id": "sterling",
+    "team_name": "Sterling College",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=sterling"
   },
   {
     "team_id": "champion christian",
@@ -198,15 +198,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=col. of ozarks"
   },
   {
-    "team_id": "northwestern",
-    "team_name": "University of Northwestern",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=northwestern"
-  },
-  {
     "team_id": "campbellsville",
     "team_name": "Campbellsville University",
     "division": "DI",
@@ -223,6 +214,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=judson"
+  },
+  {
+    "team_id": "northwestern",
+    "team_name": "University of Northwestern",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=northwestern"
   },
   {
     "team_id": "fort lauderdale",
@@ -342,6 +342,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=bethesda"
   },
   {
+    "team_id": "spurgeon",
+    "team_name": "Spurgeon College",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=spurgeon"
+  },
+  {
     "team_id": "bob jones",
     "team_name": "Bob Jones University",
     "division": "DII",
@@ -358,15 +367,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=faith baptist bible"
-  },
-  {
-    "team_id": "spurgeon",
-    "team_name": "Spurgeon College",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=spurgeon"
   },
   {
     "team_id": "manhattan christian",
