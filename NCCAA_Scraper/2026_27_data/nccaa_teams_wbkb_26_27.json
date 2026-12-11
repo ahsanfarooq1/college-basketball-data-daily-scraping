@@ -18,15 +18,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ouaz"
   },
   {
-    "team_id": "malone",
-    "team_name": "Malone University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=malone"
-  },
-  {
     "team_id": "col. of ozarks",
     "team_name": "College of the Ozarks",
     "division": "DI",
@@ -34,6 +25,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=col. of ozarks"
+  },
+  {
+    "team_id": "malone",
+    "team_name": "Malone University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=malone"
   },
   {
     "team_id": "ecclesia",
@@ -81,15 +81,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=mission"
   },
   {
-    "team_id": "nelson",
-    "team_name": "Nelson University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=nelson"
-  },
-  {
     "team_id": "paine",
     "team_name": "Paine College",
     "division": "DI",
@@ -106,6 +97,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=bethel"
+  },
+  {
+    "team_id": "nelson",
+    "team_name": "Nelson University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=nelson"
   },
   {
     "team_id": "southwestern christian",
@@ -171,15 +171,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=judson"
   },
   {
-    "team_id": "sterling",
-    "team_name": "Sterling College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=sterling"
-  },
-  {
     "team_id": "mid-america christian",
     "team_name": "Mid-America Christian University",
     "division": "DI",
@@ -187,6 +178,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=mid-america christian"
+  },
+  {
+    "team_id": "sterling",
+    "team_name": "Sterling College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=sterling"
   },
   {
     "team_id": "champion christian",
@@ -243,15 +243,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=greenville"
   },
   {
-    "team_id": "naic",
-    "team_name": "Nelson University American Indian College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=naic"
-  },
-  {
     "team_id": "wayland baptist",
     "team_name": "Wayland Baptist University",
     "division": "DI",
@@ -259,6 +250,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=wayland baptist"
+  },
+  {
+    "team_id": "naic",
+    "team_name": "Nelson University American Indian College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=naic"
   },
   {
     "team_id": "roberts wesleyan",

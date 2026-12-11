@@ -27,15 +27,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=grace"
   },
   {
-    "team_id": "malone",
-    "team_name": "Malone University",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=malone"
-  },
-  {
     "team_id": "redeemer",
     "team_name": "Redeemer University",
     "division": "DI",
@@ -54,13 +45,13 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=alice lloyd"
   },
   {
-    "team_id": "naic",
-    "team_name": "Nelson University American Indian College",
+    "team_id": "malone",
+    "team_name": "Malone University",
     "division": "DI",
     "sport": "mbkb",
     "season": "2026-27",
     "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=naic"
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=malone"
   },
   {
     "team_id": "wayland baptist",
@@ -72,6 +63,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=wayland baptist"
   },
   {
+    "team_id": "naic",
+    "team_name": "Nelson University American Indian College",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=naic"
+  },
+  {
     "team_id": "nelson",
     "team_name": "Nelson University",
     "division": "DI",
@@ -81,15 +81,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=nelson"
   },
   {
-    "team_id": "cedarville",
-    "team_name": "Cedarville University",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=cedarville"
-  },
-  {
     "team_id": "mission",
     "team_name": "Mission University",
     "division": "DI",
@@ -97,6 +88,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=mission"
+  },
+  {
+    "team_id": "cedarville",
+    "team_name": "Cedarville University",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=cedarville"
   },
   {
     "team_id": "kentucky christian",
@@ -261,15 +261,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=asbury"
   },
   {
-    "team_id": "central christian (kan.)",
-    "team_name": "Central Christian College (Kan.)",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": null,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=central christian (kan.)"
-  },
-  {
     "team_id": "houghton",
     "team_name": "Houghton University",
     "division": "DI",
@@ -295,6 +286,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=clinton"
+  },
+  {
+    "team_id": "central christian (kan.)",
+    "team_name": "Central Christian College (Kan.)",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": null,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=central christian (kan.)"
   },
   {
     "team_id": "roberts wesleyan",
@@ -432,15 +432,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=randall"
   },
   {
-    "team_id": "toccoa falls",
-    "team_name": "University of Toccoa Falls",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=toccoa falls"
-  },
-  {
     "team_id": "dallas christian",
     "team_name": "Dallas Christian College",
     "division": "DII",
@@ -475,6 +466,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=trinity bible"
+  },
+  {
+    "team_id": "toccoa falls",
+    "team_name": "University of Toccoa Falls",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=toccoa falls"
   },
   {
     "team_id": "ozark christian",
