@@ -1,5 +1,6 @@
 ERRORS: 0
-WARNINGS: 9
+WARNINGS: 10
+  ! Naia_Coach_Stats_WBKB_2026_2027.json: 14 players with more GP than their team (e.g. Thomas/Keiane Rollins 14>13, Thomas/Ameari Logan 14>13, Thomas/Jada Rawls 14>13)
   ! Njcaa_Coach_Stats_wbkb_div3_2026-27.json: 5 teams have GP but 0 points (e.g. Bergen Community College, Community College of Philadelphia, Delaware County Community College)
   ! Njcaa_Coach_Stats_mbkb_div1_2026-27.json: 3 teams have GP but 0 points (e.g. Chattanooga State Community College, Malcolm X College, Salt Lake Community College)
   ! Njcaa_Coach_Stats_mbkb_div3_2026-27.json: 3 teams have GP but 0 points (e.g. Bunker Hill Community College, Camp Community College, Dallas College - Cedar Valley)

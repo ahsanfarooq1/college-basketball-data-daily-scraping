@@ -108,15 +108,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=bethel"
   },
   {
-    "team_id": "cedarville",
-    "team_name": "Cedarville University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=cedarville"
-  },
-  {
     "team_id": "southwestern christian",
     "team_name": "Southwestern Christian University",
     "division": "DI",
@@ -151,6 +142,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=northwestern"
+  },
+  {
+    "team_id": "cedarville",
+    "team_name": "Cedarville University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=cedarville"
   },
   {
     "team_id": "clinton",
@@ -342,15 +342,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=randall"
   },
   {
-    "team_id": "trinity college of jacksonville",
-    "team_name": "Trinity College of Jacksonville",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=trinity college of jacksonville"
-  },
-  {
     "team_id": "grace christian",
     "team_name": "Grace Christian University",
     "division": "DII",
@@ -358,6 +349,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=grace christian"
+  },
+  {
+    "team_id": "trinity college of jacksonville",
+    "team_name": "Trinity College of Jacksonville",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=trinity college of jacksonville"
   },
   {
     "team_id": "pensacola christian",
@@ -513,15 +513,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=emmaus university"
   },
   {
-    "team_id": "barclay",
-    "team_name": "Barclay College",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=barclay"
-  },
-  {
     "team_id": "simmons ky",
     "team_name": "Simmons College of Kentucky",
     "division": "DII",
@@ -529,6 +520,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=simmons ky"
+  },
+  {
+    "team_id": "barclay",
+    "team_name": "Barclay College",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=barclay"
   },
   {
     "team_id": "manhattan christian",
