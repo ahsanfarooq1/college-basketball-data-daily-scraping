@@ -117,6 +117,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=asbury"
   },
   {
+    "team_id": "northwestern",
+    "team_name": "University of Northwestern",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=northwestern"
+  },
+  {
     "team_id": "southwestern christian",
     "team_name": "Southwestern Christian University",
     "division": "DI",
@@ -133,15 +142,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=grace"
-  },
-  {
-    "team_id": "northwestern",
-    "team_name": "University of Northwestern",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=northwestern"
   },
   {
     "team_id": "clinton",
@@ -198,15 +198,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=champion christian"
   },
   {
-    "team_id": "columbia international",
-    "team_name": "Columbia International University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=columbia international"
-  },
-  {
     "team_id": "alice lloyd",
     "team_name": "Alice Lloyd College",
     "division": "DI",
@@ -223,6 +214,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=azusa pacific"
+  },
+  {
+    "team_id": "columbia international",
+    "team_name": "Columbia International University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=columbia international"
   },
   {
     "team_id": "wayland baptist",
