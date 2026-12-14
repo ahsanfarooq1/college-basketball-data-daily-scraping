@@ -486,15 +486,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=emmaus university"
   },
   {
-    "team_id": "central bible university",
-    "team_name": "Central Bible University",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=central bible university"
-  },
-  {
     "team_id": "west coast baptist",
     "team_name": "West Coast Baptist College",
     "division": "DII",
@@ -502,6 +493,15 @@
     "season": "2026-27",
     "dual_division": true,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=west coast baptist"
+  },
+  {
+    "team_id": "central bible university",
+    "team_name": "Central Bible University",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=central bible university"
   },
   {
     "team_id": "crown",
