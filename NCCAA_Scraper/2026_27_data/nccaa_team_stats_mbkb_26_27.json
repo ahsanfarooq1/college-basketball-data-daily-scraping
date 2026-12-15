@@ -68,7 +68,7 @@
     "opp_apg": 29.5,
     "opp_spg": 12.0,
     "opp_bpg": 3.7,
-    "scraped_at": "2026-12-15T04:20:02"
+    "scraped_at": "2026-12-15T09:24:04"
   },
   {
     "team_id": "grace",
@@ -139,7 +139,7 @@
     "opp_apg": 13.36,
     "opp_spg": 8.73,
     "opp_bpg": 2.27,
-    "scraped_at": "2026-12-15T04:20:02"
+    "scraped_at": "2026-12-15T09:24:05"
   },
   {
     "team_id": "lancaster bible",
@@ -210,7 +210,7 @@
     "opp_apg": 13.27,
     "opp_spg": 8.27,
     "opp_bpg": 2.91,
-    "scraped_at": "2026-12-15T04:20:03"
+    "scraped_at": "2026-12-15T09:24:06"
   },
   {
     "team_id": "redeemer",
@@ -281,7 +281,7 @@
     "opp_apg": 25.44,
     "opp_spg": 12.11,
     "opp_bpg": 2.89,
-    "scraped_at": "2026-12-15T04:20:04"
+    "scraped_at": "2026-12-15T09:24:06"
   },
   {
     "team_id": "malone",
@@ -352,7 +352,7 @@
     "opp_apg": 13.22,
     "opp_spg": 8.11,
     "opp_bpg": 3.44,
-    "scraped_at": "2026-12-15T04:20:05"
+    "scraped_at": "2026-12-15T09:24:07"
   },
   {
     "team_id": "alice lloyd",
@@ -423,7 +423,7 @@
     "opp_apg": 17.5,
     "opp_spg": 6.7,
     "opp_bpg": 2.5,
-    "scraped_at": "2026-12-15T04:20:05"
+    "scraped_at": "2026-12-15T09:24:08"
   },
   {
     "team_id": "naic",
@@ -494,7 +494,7 @@
     "opp_apg": 11.1,
     "opp_spg": 7.2,
     "opp_bpg": 1.8,
-    "scraped_at": "2026-12-15T04:20:06"
+    "scraped_at": "2026-12-15T09:24:08"
   },
   {
     "team_id": "nelson",
@@ -565,7 +565,7 @@
     "opp_apg": 12.25,
     "opp_spg": 7.92,
     "opp_bpg": 3.17,
-    "scraped_at": "2026-12-15T04:20:07"
+    "scraped_at": "2026-12-15T09:24:09"
   },
   {
     "team_id": "wayland baptist",
@@ -636,7 +636,7 @@
     "opp_apg": 10.44,
     "opp_spg": 5.89,
     "opp_bpg": 3.11,
-    "scraped_at": "2026-12-15T04:20:07"
+    "scraped_at": "2026-12-15T09:24:10"
   },
   {
     "team_id": "mission",
@@ -707,7 +707,7 @@
     "opp_apg": 13.55,
     "opp_spg": 7.27,
     "opp_bpg": 3.09,
-    "scraped_at": "2026-12-15T04:20:08"
+    "scraped_at": "2026-12-15T09:24:10"
   },
   {
     "team_id": "cedarville",
@@ -778,7 +778,7 @@
     "opp_apg": 13.4,
     "opp_spg": 7.9,
     "opp_bpg": 2.7,
-    "scraped_at": "2026-12-15T04:20:09"
+    "scraped_at": "2026-12-15T09:24:11"
   },
   {
     "team_id": "kentucky christian",
@@ -849,7 +849,7 @@
     "opp_apg": 14.75,
     "opp_spg": 5.38,
     "opp_bpg": 2.0,
-    "scraped_at": "2026-12-15T04:20:09"
+    "scraped_at": "2026-12-15T09:24:12"
   },
   {
     "team_id": "justice",
@@ -920,7 +920,7 @@
     "opp_apg": 16.44,
     "opp_spg": 7.22,
     "opp_bpg": 5.0,
-    "scraped_at": "2026-12-15T04:20:10"
+    "scraped_at": "2026-12-15T09:24:12"
   },
   {
     "team_id": "champion christian",
@@ -991,7 +991,7 @@
     "opp_apg": 14.0,
     "opp_spg": 10.2,
     "opp_bpg": 2.8,
-    "scraped_at": "2026-12-15T04:20:11"
+    "scraped_at": "2026-12-15T09:24:13"
   },
   {
     "team_id": "bethel",
@@ -1062,7 +1062,7 @@
     "opp_apg": 13.5,
     "opp_spg": 6.3,
     "opp_bpg": 3.2,
-    "scraped_at": "2026-12-15T04:20:11"
+    "scraped_at": "2026-12-15T09:24:13"
   },
   {
     "team_id": "sterling",
@@ -1133,7 +1133,7 @@
     "opp_apg": 12.0,
     "opp_spg": 7.75,
     "opp_bpg": 2.25,
-    "scraped_at": "2026-12-15T04:20:12"
+    "scraped_at": "2026-12-15T09:24:14"
   },
   {
     "team_id": "warner",
@@ -1204,7 +1204,7 @@
     "opp_apg": 11.08,
     "opp_spg": 7.83,
     "opp_bpg": 4.17,
-    "scraped_at": "2026-12-15T04:20:13"
+    "scraped_at": "2026-12-15T09:24:15"
   },
   {
     "team_id": "columbia international",
@@ -1275,7 +1275,7 @@
     "opp_apg": 9.08,
     "opp_spg": 8.42,
     "opp_bpg": 2.75,
-    "scraped_at": "2026-12-15T04:20:13"
+    "scraped_at": "2026-12-15T09:24:15"
   },
   {
     "team_id": "mid-america christian",
@@ -1346,7 +1346,7 @@
     "opp_apg": 10.58,
     "opp_spg": 6.92,
     "opp_bpg": 2.58,
-    "scraped_at": "2026-12-15T04:20:14"
+    "scraped_at": "2026-12-15T09:24:16"
   },
   {
     "team_id": "ouaz",
@@ -1417,7 +1417,7 @@
     "opp_apg": 13.0,
     "opp_spg": 6.82,
     "opp_bpg": 2.18,
-    "scraped_at": "2026-12-15T04:20:15"
+    "scraped_at": "2026-12-15T09:24:17"
   },
   {
     "team_id": "azusa pacific",
@@ -1488,7 +1488,7 @@
     "opp_apg": 10.36,
     "opp_spg": 6.64,
     "opp_bpg": 2.0,
-    "scraped_at": "2026-12-15T04:20:15"
+    "scraped_at": "2026-12-15T09:24:17"
   },
   {
     "team_id": "campbellsville",
@@ -1559,7 +1559,7 @@
     "opp_apg": 12.33,
     "opp_spg": 6.17,
     "opp_bpg": 2.08,
-    "scraped_at": "2026-12-15T04:20:16"
+    "scraped_at": "2026-12-15T09:24:18"
   },
   {
     "team_id": "asbury",
@@ -1630,7 +1630,7 @@
     "opp_apg": 15.88,
     "opp_spg": 6.25,
     "opp_bpg": 1.63,
-    "scraped_at": "2026-12-15T04:20:17"
+    "scraped_at": "2026-12-15T09:24:19"
   },
   {
     "team_id": "fort lauderdale",
@@ -1701,7 +1701,7 @@
     "opp_apg": 19.7,
     "opp_spg": 10.5,
     "opp_bpg": 3.7,
-    "scraped_at": "2026-12-15T04:20:17"
+    "scraped_at": "2026-12-15T09:24:19"
   },
   {
     "team_id": "judson",
@@ -1772,7 +1772,7 @@
     "opp_apg": 17.3,
     "opp_spg": 9.8,
     "opp_bpg": 2.5,
-    "scraped_at": "2026-12-15T04:20:18"
+    "scraped_at": "2026-12-15T09:24:20"
   },
   {
     "team_id": "col. of ozarks",
@@ -1843,7 +1843,7 @@
     "opp_apg": 12.6,
     "opp_spg": 9.8,
     "opp_bpg": 3.0,
-    "scraped_at": "2026-12-15T04:20:19"
+    "scraped_at": "2026-12-15T09:24:21"
   },
   {
     "team_id": "kansas christian",
@@ -1914,7 +1914,7 @@
     "opp_apg": 18.25,
     "opp_spg": 8.38,
     "opp_bpg": 3.75,
-    "scraped_at": "2026-12-15T04:20:19"
+    "scraped_at": "2026-12-15T09:24:21"
   },
   {
     "team_id": "southwestern christian",
@@ -1985,7 +1985,7 @@
     "opp_apg": 11.31,
     "opp_spg": 6.92,
     "opp_bpg": 2.69,
-    "scraped_at": "2026-12-15T04:20:20"
+    "scraped_at": "2026-12-15T09:24:22"
   },
   {
     "team_id": "houghton",
@@ -2056,7 +2056,7 @@
     "opp_apg": 12.56,
     "opp_spg": 10.67,
     "opp_bpg": 4.11,
-    "scraped_at": "2026-12-15T04:20:21"
+    "scraped_at": "2026-12-15T09:24:23"
   },
   {
     "team_id": "ohio christian",
@@ -2127,7 +2127,7 @@
     "opp_apg": 20.0,
     "opp_spg": 5.33,
     "opp_bpg": 1.5,
-    "scraped_at": "2026-12-15T04:20:21"
+    "scraped_at": "2026-12-15T09:24:23"
   },
   {
     "team_id": "clinton",
@@ -2198,7 +2198,7 @@
     "opp_apg": 13.75,
     "opp_spg": 8.63,
     "opp_bpg": 3.0,
-    "scraped_at": "2026-12-15T04:20:22"
+    "scraped_at": "2026-12-15T09:24:24"
   },
   {
     "team_id": "northwestern",
@@ -2269,7 +2269,7 @@
     "opp_apg": 12.33,
     "opp_spg": 6.89,
     "opp_bpg": 2.33,
-    "scraped_at": "2026-12-15T04:20:23"
+    "scraped_at": "2026-12-15T09:24:25"
   },
   {
     "team_id": "central christian (kan.)",
@@ -2340,7 +2340,7 @@
     "opp_apg": 11.31,
     "opp_spg": 6.15,
     "opp_bpg": 1.69,
-    "scraped_at": "2026-12-15T04:20:23"
+    "scraped_at": "2026-12-15T09:24:25"
   },
   {
     "team_id": "roberts wesleyan",
@@ -2411,7 +2411,7 @@
     "opp_apg": 15.88,
     "opp_spg": 9.25,
     "opp_bpg": 5.0,
-    "scraped_at": "2026-12-15T04:20:24"
+    "scraped_at": "2026-12-15T09:24:26"
   },
   {
     "team_id": "ecclesia",
@@ -2482,7 +2482,7 @@
     "opp_apg": 20.57,
     "opp_spg": 10.5,
     "opp_bpg": 3.71,
-    "scraped_at": "2026-12-15T04:20:25"
+    "scraped_at": "2026-12-15T09:24:27"
   },
   {
     "team_id": "paine",
@@ -2553,7 +2553,7 @@
     "opp_apg": 16.6,
     "opp_spg": 7.0,
     "opp_bpg": 3.5,
-    "scraped_at": "2026-12-15T04:20:25"
+    "scraped_at": "2026-12-15T09:24:27"
   },
   {
     "team_id": "virginia lynchburg",
@@ -2624,7 +2624,7 @@
     "opp_apg": 30.57,
     "opp_spg": 9.36,
     "opp_bpg": 5.21,
-    "scraped_at": "2026-12-15T04:20:26"
+    "scraped_at": "2026-12-15T09:24:28"
   },
   {
     "team_id": "bethesda",
@@ -2695,7 +2695,7 @@
     "opp_apg": 20.0,
     "opp_spg": 9.15,
     "opp_bpg": 2.62,
-    "scraped_at": "2026-12-15T04:20:27"
+    "scraped_at": "2026-12-15T09:24:28"
   },
   {
     "team_id": "bob jones",
@@ -2766,7 +2766,7 @@
     "opp_apg": 13.11,
     "opp_spg": 7.56,
     "opp_bpg": 1.33,
-    "scraped_at": "2026-12-15T04:20:29"
+    "scraped_at": "2026-12-15T09:24:30"
   },
   {
     "team_id": "spurgeon",
@@ -2837,7 +2837,7 @@
     "opp_apg": 17.64,
     "opp_spg": 13.91,
     "opp_bpg": 4.36,
-    "scraped_at": "2026-12-15T04:20:30"
+    "scraped_at": "2026-12-15T09:24:31"
   },
   {
     "team_id": "faith baptist bible",
@@ -2908,7 +2908,7 @@
     "opp_apg": 14.0,
     "opp_spg": 8.1,
     "opp_bpg": 3.0,
-    "scraped_at": "2026-12-15T04:20:30"
+    "scraped_at": "2026-12-15T09:24:32"
   },
   {
     "team_id": "manhattan christian",
@@ -2979,7 +2979,7 @@
     "opp_apg": 13.33,
     "opp_spg": 7.5,
     "opp_bpg": 2.25,
-    "scraped_at": "2026-12-15T04:20:31"
+    "scraped_at": "2026-12-15T09:24:32"
   },
   {
     "team_id": "buf",
@@ -3050,7 +3050,7 @@
     "opp_apg": 21.69,
     "opp_spg": 11.62,
     "opp_bpg": 3.69,
-    "scraped_at": "2026-12-15T04:20:32"
+    "scraped_at": "2026-12-15T09:24:33"
   },
   {
     "team_id": "pensacola christian",
@@ -3121,7 +3121,7 @@
     "opp_apg": 10.0,
     "opp_spg": 9.5,
     "opp_bpg": 1.63,
-    "scraped_at": "2026-12-15T04:20:32"
+    "scraped_at": "2026-12-15T09:24:34"
   },
   {
     "team_id": "great lakes christian",
@@ -3192,7 +3192,7 @@
     "opp_apg": 18.17,
     "opp_spg": 7.5,
     "opp_bpg": 3.33,
-    "scraped_at": "2026-12-15T04:20:33"
+    "scraped_at": "2026-12-15T09:24:34"
   },
   {
     "team_id": "randall",
@@ -3263,7 +3263,7 @@
     "opp_apg": 11.56,
     "opp_spg": 9.11,
     "opp_bpg": 2.44,
-    "scraped_at": "2026-12-15T04:20:34"
+    "scraped_at": "2026-12-15T09:24:35"
   },
   {
     "team_id": "trinity college of jacksonville",
@@ -3334,7 +3334,7 @@
     "opp_apg": 16.14,
     "opp_spg": 9.86,
     "opp_bpg": 4.14,
-    "scraped_at": "2026-12-15T04:20:34"
+    "scraped_at": "2026-12-15T09:24:36"
   },
   {
     "team_id": "welch",
@@ -3405,7 +3405,7 @@
     "opp_apg": 18.7,
     "opp_spg": 7.6,
     "opp_bpg": 2.4,
-    "scraped_at": "2026-12-15T04:20:35"
+    "scraped_at": "2026-12-15T09:24:36"
   },
   {
     "team_id": "dallas christian",
@@ -3476,7 +3476,7 @@
     "opp_apg": 13.2,
     "opp_spg": 8.8,
     "opp_bpg": 3.3,
-    "scraped_at": "2026-12-15T04:20:36"
+    "scraped_at": "2026-12-15T09:24:37"
   },
   {
     "team_id": "trinity bible",
@@ -3547,7 +3547,7 @@
     "opp_apg": 17.89,
     "opp_spg": 9.44,
     "opp_bpg": 1.56,
-    "scraped_at": "2026-12-15T04:20:36"
+    "scraped_at": "2026-12-15T09:24:37"
   },
   {
     "team_id": "toccoa falls",
@@ -3618,7 +3618,7 @@
     "opp_apg": 17.33,
     "opp_spg": 7.25,
     "opp_bpg": 2.25,
-    "scraped_at": "2026-12-15T04:20:37"
+    "scraped_at": "2026-12-15T09:24:38"
   },
   {
     "team_id": "boyce",
@@ -3689,7 +3689,7 @@
     "opp_apg": 13.7,
     "opp_spg": 7.8,
     "opp_bpg": 2.1,
-    "scraped_at": "2026-12-15T04:20:38"
+    "scraped_at": "2026-12-15T09:24:39"
   },
   {
     "team_id": "ozark christian",
@@ -3760,7 +3760,7 @@
     "opp_apg": 17.44,
     "opp_spg": 9.44,
     "opp_bpg": 2.33,
-    "scraped_at": "2026-12-15T04:20:38"
+    "scraped_at": "2026-12-15T09:24:40"
   },
   {
     "team_id": "emmaus university",
@@ -3831,7 +3831,7 @@
     "opp_apg": 14.11,
     "opp_spg": 10.0,
     "opp_bpg": 3.0,
-    "scraped_at": "2026-12-15T04:20:39"
+    "scraped_at": "2026-12-15T09:24:40"
   },
   {
     "team_id": "west coast baptist",
@@ -3902,7 +3902,7 @@
     "opp_apg": 16.71,
     "opp_spg": 8.71,
     "opp_bpg": 2.86,
-    "scraped_at": "2026-12-15T04:20:40"
+    "scraped_at": "2026-12-15T09:24:41"
   },
   {
     "team_id": "central bible university",
@@ -3973,7 +3973,7 @@
     "opp_apg": 11.88,
     "opp_spg": 9.0,
     "opp_bpg": 2.13,
-    "scraped_at": "2026-12-15T04:20:40"
+    "scraped_at": "2026-12-15T09:24:42"
   },
   {
     "team_id": "crown",
@@ -4044,7 +4044,7 @@
     "opp_apg": 13.33,
     "opp_spg": 7.17,
     "opp_bpg": 3.17,
-    "scraped_at": "2026-12-15T04:20:41"
+    "scraped_at": "2026-12-15T09:24:42"
   },
   {
     "team_id": "cbs - houston",
@@ -4115,7 +4115,7 @@
     "opp_apg": 18.75,
     "opp_spg": 7.58,
     "opp_bpg": 3.42,
-    "scraped_at": "2026-12-15T04:20:42"
+    "scraped_at": "2026-12-15T09:24:43"
   },
   {
     "team_id": "kuyper",
@@ -4186,7 +4186,7 @@
     "opp_apg": 15.8,
     "opp_spg": 7.7,
     "opp_bpg": 3.2,
-    "scraped_at": "2026-12-15T04:20:42"
+    "scraped_at": "2026-12-15T09:24:43"
   },
   {
     "team_id": "moody bible",
@@ -4257,7 +4257,7 @@
     "opp_apg": 20.45,
     "opp_spg": 10.0,
     "opp_bpg": 2.73,
-    "scraped_at": "2026-12-15T04:20:43"
+    "scraped_at": "2026-12-15T09:24:44"
   },
   {
     "team_id": "grace christian",
@@ -4328,7 +4328,7 @@
     "opp_apg": 13.63,
     "opp_spg": 8.38,
     "opp_bpg": 3.5,
-    "scraped_at": "2026-12-15T04:20:44"
+    "scraped_at": "2026-12-15T09:24:45"
   },
   {
     "team_id": "union adventist university",
@@ -4399,7 +4399,7 @@
     "opp_apg": 18.5,
     "opp_spg": 11.5,
     "opp_bpg": 2.75,
-    "scraped_at": "2026-12-15T04:20:44"
+    "scraped_at": "2026-12-15T09:24:45"
   },
   {
     "team_id": "southwestern adventist",
@@ -4470,7 +4470,7 @@
     "opp_apg": 13.92,
     "opp_spg": 8.0,
     "opp_bpg": 3.42,
-    "scraped_at": "2026-12-15T04:20:45"
+    "scraped_at": "2026-12-15T09:24:46"
   },
   {
     "team_id": "barclay",
@@ -4541,7 +4541,7 @@
     "opp_apg": 14.43,
     "opp_spg": 14.0,
     "opp_bpg": 1.71,
-    "scraped_at": "2026-12-15T04:20:46"
+    "scraped_at": "2026-12-15T09:24:47"
   },
   {
     "team_id": "calvary",
@@ -4612,7 +4612,7 @@
     "opp_apg": 13.6,
     "opp_spg": 7.0,
     "opp_bpg": 3.4,
-    "scraped_at": "2026-12-15T04:20:46"
+    "scraped_at": "2026-12-15T09:24:47"
   },
   {
     "team_id": "arlington baptist",
@@ -4683,7 +4683,7 @@
     "opp_apg": 17.5,
     "opp_spg": 11.7,
     "opp_bpg": 6.0,
-    "scraped_at": "2026-12-15T04:20:47"
+    "scraped_at": "2026-12-15T09:24:48"
   },
   {
     "team_id": "simmons ky",
@@ -4754,7 +4754,7 @@
     "opp_apg": 16.73,
     "opp_spg": 9.73,
     "opp_bpg": 2.91,
-    "scraped_at": "2026-12-15T04:20:48"
+    "scraped_at": "2026-12-15T09:24:49"
   },
   {
     "team_id": "carolina christian",
@@ -4825,7 +4825,7 @@
     "opp_apg": 11.3,
     "opp_spg": 5.7,
     "opp_bpg": 1.2,
-    "scraped_at": "2026-12-15T04:20:48"
+    "scraped_at": "2026-12-15T09:24:49"
   },
   {
     "team_id": "appalachian bible",
@@ -4896,7 +4896,7 @@
     "opp_apg": 18.5,
     "opp_spg": 10.17,
     "opp_bpg": 2.5,
-    "scraped_at": "2026-12-15T04:20:49"
+    "scraped_at": "2026-12-15T09:24:50"
   },
   {
     "team_id": "north central",
@@ -4967,7 +4967,7 @@
     "opp_apg": 14.73,
     "opp_spg": 8.73,
     "opp_bpg": 2.82,
-    "scraped_at": "2026-12-15T04:20:50"
+    "scraped_at": "2026-12-15T09:24:51"
   },
   {
     "team_id": "southeastern baptist",
@@ -5038,7 +5038,7 @@
     "opp_apg": 23.14,
     "opp_spg": 16.29,
     "opp_bpg": 3.86,
-    "scraped_at": "2026-12-15T04:20:50"
+    "scraped_at": "2026-12-15T09:24:51"
   },
   {
     "team_id": "oak hills christian",
@@ -5109,7 +5109,7 @@
     "opp_apg": 20.0,
     "opp_spg": 7.86,
     "opp_bpg": 2.14,
-    "scraped_at": "2026-12-15T04:20:51"
+    "scraped_at": "2026-12-15T09:24:52"
   },
   {
     "team_id": "maranatha baptist",
@@ -5180,7 +5180,7 @@
     "opp_apg": 17.75,
     "opp_spg": 14.63,
     "opp_bpg": 2.88,
-    "scraped_at": "2026-12-15T04:20:52"
+    "scraped_at": "2026-12-15T09:24:53"
   },
   {
     "team_id": "selma",
@@ -5251,7 +5251,7 @@
     "opp_apg": 27.13,
     "opp_spg": 11.5,
     "opp_bpg": 3.25,
-    "scraped_at": "2026-12-15T04:20:52"
+    "scraped_at": "2026-12-15T09:24:53"
   },
   {
     "team_id": "azusa pacific",
@@ -5322,7 +5322,7 @@
     "opp_apg": 0.0,
     "opp_spg": 0.0,
     "opp_bpg": 0.0,
-    "scraped_at": "2026-12-15T04:20:53"
+    "scraped_at": "2026-12-15T09:24:54"
   },
   {
     "team_id": "sterling",
@@ -5393,6 +5393,6 @@
     "opp_apg": 0.0,
     "opp_spg": 0.0,
     "opp_bpg": 0.0,
-    "scraped_at": "2026-12-15T04:20:53"
+    "scraped_at": "2026-12-15T09:24:55"
   }
 ]
