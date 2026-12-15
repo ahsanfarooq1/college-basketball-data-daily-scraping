@@ -9,15 +9,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=greenville"
   },
   {
-    "team_id": "lancaster bible",
-    "team_name": "Lancaster Bible College",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=lancaster bible"
-  },
-  {
     "team_id": "grace",
     "team_name": "Grace College",
     "division": "DI",
@@ -25,6 +16,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=grace"
+  },
+  {
+    "team_id": "lancaster bible",
+    "team_name": "Lancaster Bible College",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=lancaster bible"
   },
   {
     "team_id": "redeemer",
@@ -135,15 +135,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=bethel"
   },
   {
-    "team_id": "azusa pacific",
-    "team_name": "Azusa Pacific University",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=azusa pacific"
-  },
-  {
     "team_id": "sterling",
     "team_name": "Sterling College",
     "division": "DI",
@@ -187,6 +178,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=ouaz"
+  },
+  {
+    "team_id": "azusa pacific",
+    "team_name": "Azusa Pacific University",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=azusa pacific"
   },
   {
     "team_id": "campbellsville",
@@ -306,15 +306,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=roberts wesleyan"
   },
   {
-    "team_id": "paine",
-    "team_name": "Paine College",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=paine"
-  },
-  {
     "team_id": "ecclesia",
     "team_name": "Ecclesia College",
     "division": "DI",
@@ -322,6 +313,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=ecclesia"
+  },
+  {
+    "team_id": "paine",
+    "team_name": "Paine College",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=paine"
   },
   {
     "team_id": "virginia lynchburg",
@@ -522,15 +522,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=cbs - houston"
   },
   {
-    "team_id": "grace christian",
-    "team_name": "Grace Christian University",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=grace christian"
-  },
-  {
     "team_id": "kuyper",
     "team_name": "Kuyper College",
     "division": "DII",
@@ -547,6 +538,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=moody bible"
+  },
+  {
+    "team_id": "grace christian",
+    "team_name": "Grace Christian University",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=grace christian"
   },
   {
     "team_id": "union adventist university",
