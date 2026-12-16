@@ -36,15 +36,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=kentucky christian"
   },
   {
-    "team_id": "ecclesia",
-    "team_name": "Ecclesia College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ecclesia"
-  },
-  {
     "team_id": "grace",
     "team_name": "Grace College",
     "division": "DI",
@@ -52,6 +43,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=grace"
+  },
+  {
+    "team_id": "ecclesia",
+    "team_name": "Ecclesia College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ecclesia"
   },
   {
     "team_id": "malone",
@@ -153,15 +153,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=clinton"
   },
   {
-    "team_id": "mid-america christian",
-    "team_name": "Mid-America Christian University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=mid-america christian"
-  },
-  {
     "team_id": "judson",
     "team_name": "Judson University",
     "division": "DI",
@@ -169,6 +160,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=judson"
+  },
+  {
+    "team_id": "mid-america christian",
+    "team_name": "Mid-America Christian University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=mid-america christian"
   },
   {
     "team_id": "cedarville",
@@ -225,6 +225,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=columbia international"
   },
   {
+    "team_id": "greenville",
+    "team_name": "Greenville University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=greenville"
+  },
+  {
     "team_id": "wayland baptist",
     "team_name": "Wayland Baptist University",
     "division": "DI",
@@ -241,15 +250,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ohio christian"
-  },
-  {
-    "team_id": "greenville",
-    "team_name": "Greenville University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=greenville"
   },
   {
     "team_id": "naic",
@@ -342,15 +342,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=randall"
   },
   {
-    "team_id": "grace christian",
-    "team_name": "Grace Christian University",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=grace christian"
-  },
-  {
     "team_id": "trinity college of jacksonville",
     "team_name": "Trinity College of Jacksonville",
     "division": "DII",
@@ -358,6 +349,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=trinity college of jacksonville"
+  },
+  {
+    "team_id": "grace christian",
+    "team_name": "Grace Christian University",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=grace christian"
   },
   {
     "team_id": "pensacola christian",
@@ -459,15 +459,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=cbs - houston"
   },
   {
-    "team_id": "north central",
-    "team_name": "North Central University",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=north central"
-  },
-  {
     "team_id": "trinity bible",
     "team_name": "Trinity Bible College",
     "division": "DII",
@@ -475,6 +466,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=trinity bible"
+  },
+  {
+    "team_id": "north central",
+    "team_name": "North Central University",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=north central"
   },
   {
     "team_id": "welch",
