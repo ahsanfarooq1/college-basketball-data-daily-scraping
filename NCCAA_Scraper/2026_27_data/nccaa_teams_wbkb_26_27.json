@@ -36,6 +36,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=grace"
   },
   {
+    "team_id": "malone",
+    "team_name": "Malone University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=malone"
+  },
+  {
     "team_id": "kentucky christian",
     "team_name": "Kentucky Christian University",
     "division": "DI",
@@ -52,15 +61,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ecclesia"
-  },
-  {
-    "team_id": "malone",
-    "team_name": "Malone University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=malone"
   },
   {
     "team_id": "kansas christian",
@@ -126,15 +126,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=asbury"
   },
   {
-    "team_id": "northwestern",
-    "team_name": "University of Northwestern",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=northwestern"
-  },
-  {
     "team_id": "southwestern christian",
     "team_name": "Southwestern Christian University",
     "division": "DI",
@@ -142,6 +133,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=southwestern christian"
+  },
+  {
+    "team_id": "northwestern",
+    "team_name": "University of Northwestern",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=northwestern"
   },
   {
     "team_id": "judson",
@@ -207,15 +207,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=alice lloyd"
   },
   {
-    "team_id": "azusa pacific",
-    "team_name": "Azusa Pacific University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=azusa pacific"
-  },
-  {
     "team_id": "columbia international",
     "team_name": "Columbia International University",
     "division": "DI",
@@ -223,6 +214,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=columbia international"
+  },
+  {
+    "team_id": "azusa pacific",
+    "team_name": "Azusa Pacific University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=azusa pacific"
   },
   {
     "team_id": "greenville",
@@ -243,15 +243,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=wayland baptist"
   },
   {
-    "team_id": "ohio christian",
-    "team_name": "Ohio Christian University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ohio christian"
-  },
-  {
     "team_id": "naic",
     "team_name": "Nelson University American Indian College",
     "division": "DI",
@@ -259,6 +250,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=naic"
+  },
+  {
+    "team_id": "ohio christian",
+    "team_name": "Ohio Christian University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ohio christian"
   },
   {
     "team_id": "roberts wesleyan",
