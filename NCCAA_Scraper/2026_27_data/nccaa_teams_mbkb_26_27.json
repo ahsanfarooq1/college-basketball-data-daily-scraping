@@ -216,6 +216,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=fort lauderdale"
   },
   {
+    "team_id": "col. of ozarks",
+    "team_name": "College of the Ozarks",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=col. of ozarks"
+  },
+  {
     "team_id": "clinton",
     "team_name": "Clinton College",
     "division": "DI",
@@ -232,15 +241,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=judson"
-  },
-  {
-    "team_id": "col. of ozarks",
-    "team_name": "College of the Ozarks",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=col. of ozarks"
   },
   {
     "team_id": "ohio christian",
@@ -387,15 +387,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=buf"
   },
   {
-    "team_id": "pensacola christian",
-    "team_name": "Pensacola Christian College",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=pensacola christian"
-  },
-  {
     "team_id": "great lakes christian",
     "team_name": "Great Lakes Christian College",
     "division": "DII",
@@ -403,6 +394,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=great lakes christian"
+  },
+  {
+    "team_id": "pensacola christian",
+    "team_name": "Pensacola Christian College",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=pensacola christian"
   },
   {
     "team_id": "randall",
@@ -421,6 +421,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=trinity college of jacksonville"
+  },
+  {
+    "team_id": "emmaus university",
+    "team_name": "Emmaus University",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=emmaus university"
   },
   {
     "team_id": "trinity bible",
@@ -448,15 +457,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=ozark christian"
-  },
-  {
-    "team_id": "emmaus university",
-    "team_name": "Emmaus University",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=emmaus university"
   },
   {
     "team_id": "dallas christian",
@@ -513,6 +513,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=cbs - houston"
   },
   {
+    "team_id": "grace christian",
+    "team_name": "Grace Christian University",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=grace christian"
+  },
+  {
     "team_id": "crown",
     "team_name": "Crown College",
     "division": "DII",
@@ -547,15 +556,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=moody bible"
-  },
-  {
-    "team_id": "grace christian",
-    "team_name": "Grace Christian University",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=grace christian"
   },
   {
     "team_id": "arlington baptist",
