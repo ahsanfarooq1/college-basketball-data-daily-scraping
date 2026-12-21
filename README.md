@@ -18,7 +18,7 @@ Runs **every day on GitHub Actions** (no laptop needed): NJCAA, NAIA, NCAA, NCCA
 * NCAA raw working files are kept gzipped in `NCAA_Scraper/state/` so each day only fetches new games.
 
 ## Pull the data to your machine
-`python pull_from_github.py` downloads this repo and overwrites the local `26-27 College Data/` files of NAIA, NCAA, NJCAA and NCCAA
+`python pull_from_github.py` downloads this repo and overwrites the local `26-27 College Data/` files of NAIA, NCAA, NJCAA, NCCAA and IWBF
 (`--dry-run` to preview, `--backup` to keep old copies, `--only naia,ncaa` to limit). NWAC is not touched.
 Needs only Python 3 - no login, the repo is public.
 

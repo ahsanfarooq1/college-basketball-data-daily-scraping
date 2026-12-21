@@ -1,10 +1,10 @@
-"""pull_from_github.py - pull the latest NAIA / NCAA / NJCAA / NCCAA data from GitHub and OVERWRITE the local files.
+"""pull_from_github.py - pull the latest NAIA / NCAA / NJCAA / NCCAA / IWBF data from GitHub and OVERWRITE the local files.
 
-The GitHub Action (repo ahsanfarooq1/college-basketball-data-daily-scraping) scrapes the 4 sites every day and commits
+The GitHub Action (repo ahsanfarooq1/college-basketball-data-daily-scraping) scrapes these sites every day (IWBF by its own workflow, iwbf-daily) and commits
 "26-27 College Data/<COLLEGE>/{Scraped Data,Teams List}/". This downloads the repo as one zip (public repo, no login)
 and replaces the same files in the local "26-27 College Data" folder.
 
-    python pull_from_github.py                # pull all 4 and overwrite
+    python pull_from_github.py                # pull all 5 and overwrite
     python pull_from_github.py --dry-run      # only show what would change
     python pull_from_github.py --only naia,ncaa
     python pull_from_github.py --backup       # keep the old files in _pull_backups/<timestamp>/
@@ -28,8 +28,8 @@ BRANCH = "main"
 ZIP_URL = f"https://github.com/{REPO}/archive/refs/heads/{BRANCH}.zip"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TIDY = os.path.join(ROOT, "26-27 College Data")
-SCRAPERS = ("NAIA", "NCAA", "NJCAA", "NCCAA")
-EXPECT = {"NAIA": (2, 2), "NCAA": (6, 6), "NJCAA": (6, 6), "NCCAA": (4, 4)}   # (stats files, team-list files)
+SCRAPERS = ("NAIA", "NCAA", "NJCAA", "NCCAA", "IWBF")
+EXPECT = {"NAIA": (2, 2), "NCAA": (6, 6), "NJCAA": (6, 6), "NCCAA": (4, 4), "IWBF": None}   # (stats files, team-list files); IWBF: one pair per competition (21+)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -56,7 +56,7 @@ def n_records(raw):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--only", help="comma list: naia,ncaa,njcaa,nccaa (default all 4)")
+    ap.add_argument("--only", help="comma list: naia,ncaa,njcaa,nccaa,iwbf (default all 5)")
     ap.add_argument("--dry-run", action="store_true", help="show what would change, write nothing")
     ap.add_argument("--backup", action="store_true", help="copy the files being replaced to _pull_backups/<timestamp>/")
     a = ap.parse_args()
@@ -88,7 +88,11 @@ def main():
         stats = [m for m in files if "/Scraped Data/" in m]
         lists = [m for m in files if "/Teams List/" in m]
         exp = EXPECT[n]
-        if (len(stats), len(lists)) != exp:
+        if n == "IWBF":          # one stats + one team-list file per competition (and gender): equal numbers, 21+ for 2026
+            if len(stats) != len(lists) or len(stats) < 21:
+                problems.append(f"{n}: repo has {len(stats)} data + {len(lists)} list files, expected the same number (>= 21) - NOT pulled")
+                continue
+        elif (len(stats), len(lists)) != exp:
             problems.append(f"{n}: repo has {len(stats)} data + {len(lists)} list files, expected {exp} - NOT pulled")
             continue
         # validate everything BEFORE touching local files
