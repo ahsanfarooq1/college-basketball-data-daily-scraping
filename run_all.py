@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-run_all.py - ONE command: run the 5 college scrapers (2026-27) in parallel,
+run_all.py - ONE command: run the 7 college/international scrapers (2026-27) in parallel,
 refresh their data files + team lists, and print an old-vs-new report.
 
     NAIA   -> NAIA_Scraper            (official coach-view stats; needs debug Chrome :9222)
@@ -8,9 +8,13 @@ refresh their data files + team lists, and print an old-vs-new report.
     NWAC   -> NWAC_Scraper            (official coach-view stats; needs debug Chrome :9222)
     NJCAA  -> Updated_NJCAA_Scraper   (njcaa.org API: stats + team lists)
     NCCAA  -> NCCAA_Scraper           (thenccaa.org, plain requests: stats + team lists)
+    USCAA  -> USCAA_Scraper           (theuscaa.com D1+D2 men/women; AWS WAF captcha -> LOCAL only, needs debug Chrome :9222;
+                                       if the captcha re-appears the scraper pauses until you solve it in that Chrome)
+    IWBF   -> IWBF_Scraper            (wheelchair basketball, all 2026 IWBF competitions, plain requests; run as workers:
+                                       8 competitions in parallel, then 7, then the rest, so the site's rate limit is respected)
 
 Usage (from this folder):
-    python run_all.py                    # run all 5 in parallel, then report
+    python run_all.py                    # run all 7 in parallel, then report
     python run_all.py --only njcaa,naia  # just some of them
     python run_all.py --skip ncaa
     python run_all.py --no-chrome        # don't auto-start the debug Chrome
@@ -46,6 +50,8 @@ NCAA_D = os.path.join(ROOT, "NCAA_Scraper")
 NWAC_D = os.path.join(ROOT, "NWAC_Scraper")
 NJCAA_D = os.path.join(ROOT, "Updated_NJCAA_Scraper")
 NCCAA_D = os.path.join(ROOT, "NCCAA_Scraper")
+USCAA_D = os.path.join(ROOT, "USCAA_Scraper")
+IWBF_D = os.path.join(ROOT, "IWBF_Scraper")
 NCAA_DATA = os.path.join(NCAA_D, "2026_27_data")
 NJCAA_DATA = os.path.join(NJCAA_D, "2026_2027_data")
 NCAA_SHARE = os.path.join(NCAA_D, "Share_2026-27")
@@ -76,6 +82,13 @@ def outputs(name):
         nc = os.path.join(ROOT, "26-27 College Data", "NCCAA")
         return ([os.path.join(nc, "Scraped Data", f"NCCAA_Stats_{s}_{d}_2026_2027.json") for s in ("MBB", "WBB") for d in ("DI", "DII")],
                 [os.path.join(nc, "Teams List", f"NCCAA_{g}_Teams_{d}_2026-27.json") for g in ("Men", "Women") for d in ("DI", "DII")])
+    if name == "uscaa":
+        combos = [(g, d) for g in ("mbkb", "wbkb") for d in ("d1", "d2")]
+        return ([os.path.join(USCAA_D, f"uscaa_team_stats_{g}_{d}_26_27.json") for g, d in combos],
+                [os.path.join(USCAA_D, f"uscaa_team_availability_{g}_{d}_26_27.json") for g, d in combos])
+    if name == "iwbf":      # one stats + one team-list file per competition (and gender); the number follows the site
+        return (_g(os.path.join(IWBF_D, "data", "iwbf_team_stats_*.json")),
+                _g(os.path.join(IWBF_D, "data", "iwbf_team_availability_*.json")))
     raise KeyError(name)
 
 
@@ -101,6 +114,17 @@ def job_steps(name):
                         "--attach", "--cdp-url", CDP_URL, "--delay", "2.5"])
         seq.append([PY, os.path.join(ROOT, "run_all.py"), "--_nwac-availability"])
         return [(NWAC_D, [[seq[i] for i in range(len(seq))]])]
+    if name == "uscaa":
+        # --no-sync: run_all's sync_tidy copies the files into 26-27 College Data/USCAA only if the run is OK + no CRITICAL alert
+        return [(USCAA_D, [[[PY, "uscaa_scraper.py", "--no-sync"]]])]
+    if name == "iwbf":
+        # workers: one process per competition, in waves of 8, 7 and the rest (iwbf_scraper.py --plan); each wave waits for the
+        # previous one. --no-sync: sync_tidy copies the files into 26-27 College Data/IWBF only if the run is OK.
+        out = subprocess.run([PY, "iwbf_scraper.py", "--plan"], cwd=IWBF_D, capture_output=True, text=True, encoding="utf-8",
+                             env=dict(os.environ, PYTHONUTF8="1")).stdout.strip().splitlines()
+        plan = json.loads(out[-1])
+        return [(IWBF_D, [[[PY, "iwbf_scraper.py", "--comp", cid, "--no-sync", "--verify"]] for cid in plan[w]])
+                for w in ("w1", "w2", "w3") if plan.get(w)]
     if name == "ncaa":
         run = os.path.join(NCAA_D, "run_ncaa.ps1")
         if os.name == "nt":
@@ -393,8 +417,8 @@ def nwac_availability():
 
 # ------------------------------------------------------------------ main
 def main():
-    ap = argparse.ArgumentParser(description="Run all 5 college scrapers in parallel + old-vs-new report")
-    ap.add_argument("--only", help="comma list: naia,ncaa,nwac,njcaa,nccaa")
+    ap = argparse.ArgumentParser(description="Run all 7 college/international scrapers in parallel + old-vs-new report")
+    ap.add_argument("--only", help="comma list: naia,ncaa,nwac,njcaa,nccaa,uscaa,iwbf")
     ap.add_argument("--skip", help="comma list to skip")
     ap.add_argument("--no-chrome", action="store_true")
     ap.add_argument("--report-only", action="store_true")
@@ -404,12 +428,14 @@ def main():
     if a._nwac_availability:
         return nwac_availability()
 
-    default = ["njcaa", "naia", "nwac", "ncaa", "nccaa"]
+    default = ["njcaa", "naia", "nwac", "ncaa", "nccaa", "uscaa", "iwbf"]
     if os.environ.get("GITHUB_ACTIONS"):
+        default.remove("iwbf")      # IWBF has its own workflow (iwbf-daily.yml): one worker per competition
         default.remove("nwac")      # NWAC sits behind a Cloudflare Turnstile that needs a real, human-verified browser
+        default.remove("uscaa")     # USCAA sits behind an AWS WAF captcha (same story): local runs only
     names = [n.strip() for n in a.only.split(",")] if a.only else default
     names = [n for n in names if n not in (a.skip or "").split(",")]
-    bad = [n for n in names if n not in ("naia", "ncaa", "nwac", "njcaa", "nccaa")]
+    bad = [n for n in names if n not in ("naia", "ncaa", "nwac", "njcaa", "nccaa", "uscaa", "iwbf")]
     if bad:
         sys.exit(f"unknown scraper(s): {bad}")
 
@@ -433,11 +459,11 @@ def main():
     take_snapshot(names, before)
     print("[run] snapshot of current files saved (for old-vs-new comparison)")
 
-    if any(n in names for n in ("naia", "nwac")) and not a.no_chrome:
+    if any(n in names for n in ("naia", "nwac", "uscaa")) and not a.no_chrome:
         if not ensure_chrome():
-            print("[chrome] could not start debug Chrome - NAIA/NWAC will probably fail")
-    elif any(n in names for n in ("naia", "nwac")) and not port_open():
-        print(f"[chrome] WARNING: nothing on :{CDP_PORT}; NAIA/NWAC need the debug Chrome")
+            print("[chrome] could not start debug Chrome - NAIA/NWAC/USCAA will probably fail")
+    elif any(n in names for n in ("naia", "nwac", "uscaa")) and not port_open():
+        print(f"[chrome] WARNING: nothing on :{CDP_PORT}; NAIA/NWAC/USCAA need the debug Chrome")
 
     jobs = {n: Job(n, logs) for n in names}
     for j in jobs.values():

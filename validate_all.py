@@ -1,4 +1,4 @@
-"""Quality check of '26-27 College Data' (all 4 colleges). Usage: python validate_all.py"""
+"""Quality check of '26-27 College Data' (4 colleges + IWBF). Usage: python validate_all.py"""
 import collections, glob, json, os, sys
 ROOT = os.path.dirname(os.path.abspath(__file__))
 D = os.path.join(ROOT, "26-27 College Data")
@@ -11,10 +11,12 @@ def load(p):
 
 NUM_SKIP = {"team_id", "team_name", "record_type", "Name", "player_id", "Player", "Pos", "Class", "Yr", "No", "Jersey"}
 all_list_names = {}
-for col in ("NAIA", "NCAA", "NJCAA", "NWAC", "NCCAA"):
+for col in ("NAIA", "NCAA", "NJCAA", "NWAC", "NCCAA", "IWBF"):
     sd, tl = glob.glob(os.path.join(D, col, "Scraped Data", "*.json")), glob.glob(os.path.join(D, col, "Teams List", "*.json"))
-    exp = {"NAIA": (2, 2), "NCAA": (6, 6), "NJCAA": (6, 6), "NWAC": (2, 2), "NCCAA": (4, 4)}[col]
-    if (len(sd), len(tl)) != exp: E(f"{col}: expected {exp} files (data,lists) got {(len(sd), len(tl))}")
+    exp = {"NAIA": (2, 2), "NCAA": (6, 6), "NJCAA": (6, 6), "NWAC": (2, 2), "NCCAA": (4, 4), "IWBF": None}[col]
+    if col == "IWBF":       # one stats + one team-list file per competition (and gender): equal numbers, 21+ for 2026
+        if len(sd) != len(tl) or len(sd) < 21: E(f"IWBF: expected the same number (>= 21) of data and list files, got {(len(sd), len(tl))}")
+    elif (len(sd), len(tl)) != exp: E(f"{col}: expected {exp} files (data,lists) got {(len(sd), len(tl))}")
     stat_teams = {}
     for p in sd:
         n = os.path.basename(p); d = load(p)

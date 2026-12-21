@@ -1,0 +1,46 @@
+name: iwbf-worker
+description: Scrape ONE IWBF competition (stats + team-list files, men/women split inside) and upload the result as an artifact
+inputs:
+  comp:
+    description: IWBF competition id
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+
+    - name: Restore this competition's box-score cache (compressed in git, so only new games are downloaded)
+      shell: bash
+      run: |
+        mkdir -p IWBF_Scraper/_cache
+        f="IWBF_Scraper/state/${{ inputs.comp }}.json.gz"
+        if [ -f "$f" ]; then gunzip -c "$f" > "IWBF_Scraper/_cache/${{ inputs.comp }}.json"; echo "cache restored"; else echo "no cache yet - full scrape of this competition"; fi
+
+    - name: Scrape competition ${{ inputs.comp }} (standard library only, no pip install)
+      shell: bash
+      env:
+        PYTHONUTF8: "1"
+        PYTHONUNBUFFERED: "1"
+      run: python IWBF_Scraper/iwbf_scraper.py --comp "${{ inputs.comp }}" --verify
+
+    - name: Stage this competition's files only (so workers never overwrite each other's files)
+      if: always()
+      shell: bash
+      run: |
+        id="${{ inputs.comp }}"
+        D="26-27 College Data/IWBF"
+        mkdir -p "out/scraped" "out/lists" "out/state"
+        cp "$D/Scraped Data/"*_${id}_*.json out/scraped/ 2>/dev/null || true
+        cp "$D/Teams List/"*_${id}_*.json out/lists/ 2>/dev/null || true
+        [ -f "IWBF_Scraper/_cache/${id}.json" ] && gzip -nc "IWBF_Scraper/_cache/${id}.json" > "out/state/${id}.json.gz" || true
+        ls -R out | head -20
+
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: iwbf-${{ inputs.comp }}
+        path: out/
+        if-no-files-found: warn
+        retention-days: 3

@@ -1,0 +1,66 @@
+[
+    {
+        "team_name": "Argentina",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Australia",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Brazil",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Canada",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Colombia",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Germany",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Great Britain",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Iran",
+        "data_availablity": "none"
+    },
+    {
+        "team_name": "Italy",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Japan",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Morocco",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Netherlands",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Poland",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Spain",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Türkiye",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "USA",
+        "data_availablity": "partial"
+    }
+]

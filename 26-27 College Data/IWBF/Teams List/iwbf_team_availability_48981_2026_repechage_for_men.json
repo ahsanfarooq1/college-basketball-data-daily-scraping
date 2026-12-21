@@ -1,0 +1,34 @@
+[
+    {
+        "team_name": "Brazil",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Iran",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Korea",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Netherlands",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Poland",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Senegal",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Thailand",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Venezuela",
+        "data_availablity": "none"
+    }
+]

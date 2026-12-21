@@ -1,0 +1,26 @@
+[
+    {
+        "team_name": "Argentina",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Bolivia",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Brazil",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Chile",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Colombia",
+        "data_availablity": "partial"
+    },
+    {
+        "team_name": "Peru",
+        "data_availablity": "partial"
+    }
+]

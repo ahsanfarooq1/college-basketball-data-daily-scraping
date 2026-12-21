@@ -1,0 +1,143 @@
+name: iwbf-daily
+
+# IWBF (wheelchair basketball) - every competition of the year, one worker (= one runner) per competition.
+# Rate-limit friendly: the workers run in waves - 8 at once, then 7, then the rest - never all together.
+# Each worker restores its box-score cache from IWBF_Scraper/state/<id>.json.gz, so a normal day only downloads new games.
+# The collect job commits "26-27 College Data/IWBF/" + the caches once (the workers never push, so no push races).
+on:
+  schedule:
+    - cron: "30 8 * * *"          # 08:30 UTC = 13:30 Pakistan time, after the college workflow (daily.yml)
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Optional: comma list of IWBF competition ids (empty = every competition of the year)"
+        required: false
+        default: ""
+
+concurrency:
+  group: iwbf-daily
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      w1: ${{ steps.plan.outputs.w1 }}
+      w2: ${{ steps.plan.outputs.w2 }}
+      w3: ${{ steps.plan.outputs.w3 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: plan
+        env:
+          PYTHONUTF8: "1"
+        run: |
+          ONLY="${{ github.event.inputs.only }}"
+          if [ -n "$ONLY" ]; then ARGS="--comp $ONLY"; else ARGS=""; fi
+          P=$(python IWBF_Scraper/iwbf_scraper.py --plan $ARGS | tail -n 1)
+          echo "$P"
+          for w in w1 w2 w3; do
+            echo "$w=$(echo "$P" | python -c "import sys,json;print(json.dumps(json.load(sys.stdin)['$w']))")" >> "$GITHUB_OUTPUT"
+          done
+
+  wave1:                                   # 8 workers at once
+    needs: plan
+    if: needs.plan.outputs.w1 != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        comp: ${{ fromJSON(needs.plan.outputs.w1) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/iwbf-worker
+        with:
+          comp: ${{ matrix.comp }}
+
+  wave2:                                   # then 7 workers
+    needs: [plan, wave1]
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.w2 != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        comp: ${{ fromJSON(needs.plan.outputs.w2) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/iwbf-worker
+        with:
+          comp: ${{ matrix.comp }}
+
+  wave3:                                   # then the rest (7 today)
+    needs: [plan, wave2]
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.w3 != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        comp: ${{ fromJSON(needs.plan.outputs.w3) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/iwbf-worker
+        with:
+          comp: ${{ matrix.comp }}
+
+  collect:
+    needs: [plan, wave1, wave2, wave3]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: iwbf-*
+          path: _art
+
+      - name: Put each competition's fresh files in place (its old files, also an earlier men/women split, are replaced)
+        run: |
+          D="26-27 College Data/IWBF"
+          mkdir -p "$D/Scraped Data" "$D/Teams List" IWBF_Scraper/state
+          n=0
+          for d in _art/iwbf-*/; do
+            id=$(basename "$d" | sed 's/^iwbf-//')
+            if ls "$d"scraped/*.json >/dev/null 2>&1 && ls "$d"lists/*.json >/dev/null 2>&1; then
+              rm -f "$D/Scraped Data/"*_${id}_*.json "$D/Teams List/"*_${id}_*.json
+              cp "$d"scraped/*.json "$D/Scraped Data/"
+              cp "$d"lists/*.json "$D/Teams List/"
+              [ -f "$d"state/${id}.json.gz ] && cp "$d"state/${id}.json.gz IWBF_Scraper/state/
+              n=$((n+1))
+            else
+              echo "::warning::competition $id produced no files - its previous files are kept"
+            fi
+          done
+          echo "competitions updated: $n"
+          echo "stats files: $(ls "$D/Scraped Data" | wc -l)   team-list files: $(ls "$D/Teams List" | wc -l)"
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > IWBF_LAST_RUN_UTC.txt
+
+      - name: Commit
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "26-27 College Data/IWBF" IWBF_Scraper/state IWBF_LAST_RUN_UTC.txt
+          if git diff --cached --quiet -- "26-27 College Data/IWBF" IWBF_Scraper/state; then
+            echo "nothing changed in the data"; git reset -q
+          else
+            git commit -m "data: IWBF daily scrape $(date -u +%Y-%m-%d)"
+            for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep 15; done
+          fi
+
+      - name: Fail the run (=> GitHub e-mails you) if a worker failed
+        run: |
+          echo "wave1=${{ needs.wave1.result }} wave2=${{ needs.wave2.result }} wave3=${{ needs.wave3.result }}"
+          if [ "${{ needs.wave1.result }}" = "failure" ] || [ "${{ needs.wave2.result }}" = "failure" ] || [ "${{ needs.wave3.result }}" = "failure" ]; then
+            echo "::error::at least one IWBF worker failed - see that worker's log (its old files were kept)"; exit 1
+          fi
