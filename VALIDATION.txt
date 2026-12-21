@@ -1,11 +1,10 @@
 ERRORS: 0
-WARNINGS: 10
+WARNINGS: 9
   ! NCAA_Accumulated_Stats_MBB_D1_2026_2027.json: 1 players with more GP than their team (e.g. Reinhardt/Ben Abernathy 3>2)
   ! NCAA_Accumulated_Stats_WBB_D2_2026_2027.json: 1 teams have GP but 0 points (e.g. Bushnell)
   ! Njcaa_Coach_Stats_wbkb_div2_2026-27.json: 11 players with more GP than their team (e.g. Johnson County/Anonda Ford 10>8, Johnson County/Jakayla Davis 10>8, Johnson County/Cammi Unruh 10>8)
   ! Njcaa_Coach_Stats_wbkb_div2_2026-27.json: 5 teams have GP but 0 points (e.g. Enterprise State Community College, Guilford Technical Community College, Prairie State College)
   ! Njcaa_Coach_Stats_wbkb_div1_2026-27.json: 3 teams have GP but 0 points (e.g. Albany Technical College, Bryant & Stratton College - Ohio, Wayne County Community College District)
-  ! Njcaa_Coach_Stats_mbkb_div1_2026-27.json: 1 teams have GP but 0 points (e.g. Malcolm X College)
   ! Njcaa_Coach_Stats_mbkb_div3_2026-27.json: 2 teams have GP but 0 points (e.g. Bunker Hill Community College, Dallas College - Cedar Valley)
   ! Njcaa_Coach_Stats_wbkb_div3_2026-27.json: 3 teams have GP but 0 points (e.g. Community College of Philadelphia, Delaware County Community College, Passaic County Community College)
   ! Njcaa_Coach_Stats_mbkb_div2_2026-27.json: 2 teams have GP but 0 points (e.g. Jamestown Community College, Prairie State College)

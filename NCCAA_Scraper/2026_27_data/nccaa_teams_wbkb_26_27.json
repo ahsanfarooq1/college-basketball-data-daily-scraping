@@ -45,6 +45,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=kentucky christian"
   },
   {
+    "team_id": "ecclesia",
+    "team_name": "Ecclesia College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ecclesia"
+  },
+  {
     "team_id": "kansas christian",
     "team_name": "Kansas Christian College",
     "division": "DI",
@@ -106,15 +115,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=nelson"
-  },
-  {
-    "team_id": "ecclesia",
-    "team_name": "Ecclesia College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ecclesia"
   },
   {
     "team_id": "southwestern christian",
@@ -351,6 +351,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=trinity college of jacksonville"
   },
   {
+    "team_id": "faith baptist bible",
+    "team_name": "Faith Baptist Bible College",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=faith baptist bible"
+  },
+  {
     "team_id": "grace christian",
     "team_name": "Grace Christian University",
     "division": "DII",
@@ -367,15 +376,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=pensacola christian"
-  },
-  {
-    "team_id": "faith baptist bible",
-    "team_name": "Faith Baptist Bible College",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=faith baptist bible"
   },
   {
     "team_id": "randall",
@@ -432,15 +432,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=great lakes christian"
   },
   {
-    "team_id": "toccoa falls",
-    "team_name": "University of Toccoa Falls",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=toccoa falls"
-  },
-  {
     "team_id": "welch",
     "team_name": "Welch College",
     "division": "DII",
@@ -475,6 +466,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=cbs - houston"
+  },
+  {
+    "team_id": "toccoa falls",
+    "team_name": "University of Toccoa Falls",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=toccoa falls"
   },
   {
     "team_id": "north central",
