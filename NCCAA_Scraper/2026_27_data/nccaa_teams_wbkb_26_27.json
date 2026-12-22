@@ -207,15 +207,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=alice lloyd"
   },
   {
-    "team_id": "columbia international",
-    "team_name": "Columbia International University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=columbia international"
-  },
-  {
     "team_id": "azusa pacific",
     "team_name": "Azusa Pacific University",
     "division": "DI",
@@ -223,6 +214,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=azusa pacific"
+  },
+  {
+    "team_id": "columbia international",
+    "team_name": "Columbia International University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=columbia international"
   },
   {
     "team_id": "greenville",
@@ -486,15 +486,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=north central"
   },
   {
-    "team_id": "central bible university",
-    "team_name": "Central Bible University",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=central bible university"
-  },
-  {
     "team_id": "southeastern baptist",
     "team_name": "Southeastern Baptist College",
     "division": "DII",
@@ -502,6 +493,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=southeastern baptist"
+  },
+  {
+    "team_id": "central bible university",
+    "team_name": "Central Bible University",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=central bible university"
   },
   {
     "team_id": "emmaus university",

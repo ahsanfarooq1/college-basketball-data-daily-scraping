@@ -54,15 +54,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=alice lloyd"
   },
   {
-    "team_id": "naic",
-    "team_name": "Nelson University American Indian College",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=naic"
-  },
-  {
     "team_id": "nelson",
     "team_name": "Nelson University",
     "division": "DI",
@@ -79,6 +70,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=wayland baptist"
+  },
+  {
+    "team_id": "naic",
+    "team_name": "Nelson University American Indian College",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=naic"
   },
   {
     "team_id": "mission",
@@ -198,13 +198,13 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=warner"
   },
   {
-    "team_id": "fort lauderdale",
-    "team_name": "University of Fort Lauderdale",
+    "team_id": "col. of ozarks",
+    "team_name": "College of the Ozarks",
     "division": "DI",
     "sport": "mbkb",
     "season": "2026-27",
     "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=fort lauderdale"
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=col. of ozarks"
   },
   {
     "team_id": "asbury",
@@ -214,15 +214,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=asbury"
-  },
-  {
-    "team_id": "col. of ozarks",
-    "team_name": "College of the Ozarks",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=col. of ozarks"
   },
   {
     "team_id": "clinton",
@@ -250,6 +241,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=judson"
+  },
+  {
+    "team_id": "fort lauderdale",
+    "team_name": "University of Fort Lauderdale",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=fort lauderdale"
   },
   {
     "team_id": "kansas christian",
