@@ -1,42 +1,41 @@
-ALERT REPORT  2026-12-23 09:58
+ALERT REPORT  2026-12-23 15:43
 ======================================================================
 STATUS: ALL CLEAR - no website structure change or bad output detected (NJCAA, NAIA, NCAA, NCCAA)
 
-DAILY SCRAPE REPORT  2026-12-23 09:58   (season 2026-27)
+DAILY SCRAPE REPORT  2026-12-23 15:43   (season 2026-27)
 ======================================================================
 
-[NJCAA]  OK  (17.8 min)
+[NJCAA]  OK  (18.0 min)
   Njcaa_Coach_Stats_mbkb_div1_2026-27.json
       teams with games : 178 -> 178  (+0)
-      team-games (GP)  : 2066 -> 2079  (+13)
-      players w/ games : 2366 -> 2372  (+6)
-      teams whose GP changed: 10
+      team-games (GP)  : 2079 -> 2079  (+0)
+      players w/ games : 2372 -> 2372  (+0)
+      teams whose GP changed: 0
   Njcaa_Coach_Stats_mbkb_div2_2026-27.json
       teams with games : 154 -> 154  (+0)
-      team-games (GP)  : 1762 -> 1776  (+14)
-      players w/ games : 2057 -> 2056  (-1)
-      teams whose GP changed: 13
-      !! GP went DOWN for 2 team(s): Gogebic Community College 14->13, Southwestern Michigan College 12->10
+      team-games (GP)  : 1776 -> 1781  (+5)
+      players w/ games : 2056 -> 2056  (+0)
+      teams whose GP changed: 3
   Njcaa_Coach_Stats_mbkb_div3_2026-27.json
       teams with games : 90 -> 90  (+0)
-      team-games (GP)  : 1041 -> 1047  (+6)
+      team-games (GP)  : 1047 -> 1048  (+1)
       players w/ games : 1262 -> 1262  (+0)
-      teams whose GP changed: 4
+      teams whose GP changed: 1
   Njcaa_Coach_Stats_wbkb_div1_2026-27.json
       teams with games : 171 -> 171  (+0)
-      team-games (GP)  : 1902 -> 1910  (+8)
+      team-games (GP)  : 1910 -> 1910  (+0)
       players w/ games : 2014 -> 2014  (+0)
-      teams whose GP changed: 6
+      teams whose GP changed: 0
   Njcaa_Coach_Stats_wbkb_div2_2026-27.json
       teams with games : 135 -> 135  (+0)
-      team-games (GP)  : 1496 -> 1505  (+9)
-      players w/ games : 1486 -> 1486  (+0)
-      teams whose GP changed: 9
+      team-games (GP)  : 1505 -> 1511  (+6)
+      players w/ games : 1486 -> 1487  (+1)
+      teams whose GP changed: 5
   Njcaa_Coach_Stats_wbkb_div3_2026-27.json
       teams with games : 69 -> 69  (+0)
-      team-games (GP)  : 659 -> 660  (+1)
-      players w/ games : 640 -> 641  (+1)
-      teams whose GP changed: 1
+      team-games (GP)  : 660 -> 660  (+0)
+      players w/ games : 641 -> 641  (+0)
+      teams whose GP changed: 0
   Njcaa_Women_Teams_d1_2026-2027.json: 183 -> 183 teams | partial 171->171 | none 12->12
         none -> partial: 0 team(s)
   Njcaa_Women_Teams_d2_2026-2027.json: 137 -> 137 teams | partial 135->135 | none 2->2
@@ -53,20 +52,20 @@ DAILY SCRAPE REPORT  2026-12-23 09:58   (season 2026-27)
 [NAIA]  OK  (0.1 min)
   Naia_Coach_Stats_MBKB_2026_2027.json
       teams with games : 219 -> 219  (+0)
-      team-games (GP)  : 2769 -> 2775  (+6)
-      players w/ games : 3404 -> 3407  (+3)
-      teams whose GP changed: 6
+      team-games (GP)  : 2775 -> 2775  (+0)
+      players w/ games : 3407 -> 3407  (+0)
+      teams whose GP changed: 0
   Naia_Coach_Stats_WBKB_2026_2027.json
       teams with games : 230 -> 230  (+0)
-      team-games (GP)  : 2778 -> 2780  (+2)
+      team-games (GP)  : 2780 -> 2780  (+0)
       players w/ games : 3173 -> 3173  (+0)
-      teams whose GP changed: 2
+      teams whose GP changed: 0
   naia_mens_teams_2026_27.json: 220 -> 220 teams | partial 219->219 | none 1->1
         none -> partial: 0 team(s)
   naia_womens_teams_2026_27.json: 243 -> 243 teams | partial 230->230 | none 13->13
         none -> partial: 0 team(s)
 
-[NCAA]  OK  (3.6 min)
+[NCAA]  OK  (2.9 min)
   NCAA_Accumulated_Stats_MBB_D1_2026_2027.json: NEW file - 709 teams with games, 9000 players with games
   NCAA_Accumulated_Stats_MBB_D2_2026_2027.json: NEW file - 537 teams with games, 6466 players with games
   NCAA_Accumulated_Stats_MBB_D3_2026_2027.json: NEW file - 615 teams with games, 9332 players with games
@@ -86,12 +85,12 @@ DAILY SCRAPE REPORT  2026-12-23 09:58   (season 2026-27)
   NCAA_Women_Teams_D3_2026-27.json: 415 -> 415 teams | partial 415->415 | none 0->0
         none -> partial: 0 team(s)
 
-[NCCAA]  OK  (1.6 min)
+[NCCAA]  OK  (1.5 min)
   NCCAA_Stats_MBB_DI_2026_2027.json
       teams with games : 38 -> 38  (+0)
-      team-games (GP)  : 434 -> 435  (+1)
+      team-games (GP)  : 435 -> 435  (+0)
       players w/ games : 687 -> 687  (+0)
-      teams whose GP changed: 1
+      teams whose GP changed: 0
   NCCAA_Stats_MBB_DII_2026_2027.json
       teams with games : 36 -> 36  (+0)
       team-games (GP)  : 359 -> 359  (+0)
@@ -99,9 +98,9 @@ DAILY SCRAPE REPORT  2026-12-23 09:58   (season 2026-27)
       teams whose GP changed: 0
   NCCAA_Stats_WBB_DI_2026_2027.json
       teams with games : 37 -> 37  (+0)
-      team-games (GP)  : 403 -> 405  (+2)
+      team-games (GP)  : 405 -> 405  (+0)
       players w/ games : 551 -> 551  (+0)
-      teams whose GP changed: 2
+      teams whose GP changed: 0
   NCCAA_Stats_WBB_DII_2026_2027.json
       teams with games : 27 -> 27  (+0)
       team-games (GP)  : 248 -> 248  (+0)
