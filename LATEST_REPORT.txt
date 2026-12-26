@@ -1,11 +1,11 @@
-ALERT REPORT  2026-12-26 09:46
+ALERT REPORT  2026-12-26 14:56
 ======================================================================
 STATUS: ALL CLEAR - no website structure change or bad output detected (NJCAA, NAIA, NCAA, NCCAA)
 
-DAILY SCRAPE REPORT  2026-12-26 09:46   (season 2026-27)
+DAILY SCRAPE REPORT  2026-12-26 14:56   (season 2026-27)
 ======================================================================
 
-[NJCAA]  OK  (17.7 min)
+[NJCAA]  OK  (18.5 min)
   Njcaa_Coach_Stats_mbkb_div1_2026-27.json
       teams with games : 178 -> 178  (+0)
       team-games (GP)  : 2075 -> 2075  (+0)
@@ -23,9 +23,9 @@ DAILY SCRAPE REPORT  2026-12-26 09:46   (season 2026-27)
       teams whose GP changed: 0
   Njcaa_Coach_Stats_wbkb_div1_2026-27.json
       teams with games : 171 -> 171  (+0)
-      team-games (GP)  : 1910 -> 1911  (+1)
+      team-games (GP)  : 1911 -> 1911  (+0)
       players w/ games : 2015 -> 2015  (+0)
-      teams whose GP changed: 1
+      teams whose GP changed: 0
   Njcaa_Coach_Stats_wbkb_div2_2026-27.json
       teams with games : 135 -> 135  (+0)
       team-games (GP)  : 1511 -> 1511  (+0)
