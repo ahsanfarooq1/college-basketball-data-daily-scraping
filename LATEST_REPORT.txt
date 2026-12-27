@@ -1,16 +1,16 @@
-ALERT REPORT  2026-12-26 14:56
+ALERT REPORT  2026-12-27 10:39
 ======================================================================
 STATUS: ALL CLEAR - no website structure change or bad output detected (NJCAA, NAIA, NCAA, NCCAA)
 
-DAILY SCRAPE REPORT  2026-12-26 14:56   (season 2026-27)
+DAILY SCRAPE REPORT  2026-12-27 10:39   (season 2026-27)
 ======================================================================
 
-[NJCAA]  OK  (18.5 min)
+[NJCAA]  OK  (17.5 min)
   Njcaa_Coach_Stats_mbkb_div1_2026-27.json
       teams with games : 178 -> 178  (+0)
-      team-games (GP)  : 2075 -> 2075  (+0)
+      team-games (GP)  : 2075 -> 2077  (+2)
       players w/ games : 2371 -> 2371  (+0)
-      teams whose GP changed: 0
+      teams whose GP changed: 2
   Njcaa_Coach_Stats_mbkb_div2_2026-27.json
       teams with games : 154 -> 154  (+0)
       team-games (GP)  : 1780 -> 1780  (+0)
@@ -85,12 +85,12 @@ DAILY SCRAPE REPORT  2026-12-26 14:56   (season 2026-27)
   NCAA_Women_Teams_D3_2026-27.json: 415 -> 415 teams | partial 415->415 | none 0->0
         none -> partial: 0 team(s)
 
-[NCCAA]  OK  (1.6 min)
+[NCCAA]  OK  (1.5 min)
   NCCAA_Stats_MBB_DI_2026_2027.json
       teams with games : 38 -> 38  (+0)
-      team-games (GP)  : 435 -> 435  (+0)
+      team-games (GP)  : 435 -> 436  (+1)
       players w/ games : 687 -> 687  (+0)
-      teams whose GP changed: 0
+      teams whose GP changed: 1
   NCCAA_Stats_MBB_DII_2026_2027.json
       teams with games : 36 -> 36  (+0)
       team-games (GP)  : 360 -> 360  (+0)
@@ -98,9 +98,9 @@ DAILY SCRAPE REPORT  2026-12-26 14:56   (season 2026-27)
       teams whose GP changed: 0
   NCCAA_Stats_WBB_DI_2026_2027.json
       teams with games : 37 -> 37  (+0)
-      team-games (GP)  : 405 -> 405  (+0)
+      team-games (GP)  : 405 -> 406  (+1)
       players w/ games : 551 -> 551  (+0)
-      teams whose GP changed: 0
+      teams whose GP changed: 1
   NCCAA_Stats_WBB_DII_2026_2027.json
       teams with games : 27 -> 27  (+0)
       team-games (GP)  : 248 -> 248  (+0)
