@@ -225,6 +225,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=columbia international"
   },
   {
+    "team_id": "naic",
+    "team_name": "Nelson University American Indian College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=naic"
+  },
+  {
     "team_id": "greenville",
     "team_name": "Greenville University",
     "division": "DI",
@@ -241,15 +250,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=wayland baptist"
-  },
-  {
-    "team_id": "naic",
-    "team_name": "Nelson University American Indian College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=naic"
   },
   {
     "team_id": "ohio christian",
