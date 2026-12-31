@@ -36,6 +36,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=grace"
   },
   {
+    "team_id": "kansas christian",
+    "team_name": "Kansas Christian College",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=kansas christian"
+  },
+  {
     "team_id": "kentucky christian",
     "team_name": "Kentucky Christian University",
     "division": "DI",
@@ -52,15 +61,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=ecclesia"
-  },
-  {
-    "team_id": "kansas christian",
-    "team_name": "Kansas Christian College",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=kansas christian"
   },
   {
     "team_id": "malone",
@@ -126,6 +126,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=southwestern christian"
   },
   {
+    "team_id": "asbury",
+    "team_name": "Asbury University",
+    "division": "DI",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=asbury"
+  },
+  {
     "team_id": "northwestern",
     "team_name": "University of Northwestern",
     "division": "DI",
@@ -151,15 +160,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=mid-america christian"
-  },
-  {
-    "team_id": "asbury",
-    "team_name": "Asbury University",
-    "division": "DI",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball&year=2026&school=asbury"
   },
   {
     "team_id": "sterling",
@@ -441,6 +441,15 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=welch"
   },
   {
+    "team_id": "cbs - houston",
+    "team_name": "College of Biblical Studies - Houston",
+    "division": "DII",
+    "sport": "wbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=cbs - houston"
+  },
+  {
     "team_id": "ozark christian",
     "team_name": "Ozark Christian College",
     "division": "DII",
@@ -457,15 +466,6 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=trinity bible"
-  },
-  {
-    "team_id": "cbs - houston",
-    "team_name": "College of Biblical Studies - Houston",
-    "division": "DII",
-    "sport": "wbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=wbball2&year=2026&school=cbs - houston"
   },
   {
     "team_id": "toccoa falls",
