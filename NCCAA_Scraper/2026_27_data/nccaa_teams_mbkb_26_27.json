@@ -27,15 +27,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=lancaster bible"
   },
   {
-    "team_id": "malone",
-    "team_name": "Malone University",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=malone"
-  },
-  {
     "team_id": "redeemer",
     "team_name": "Redeemer University",
     "division": "DI",
@@ -43,6 +34,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=redeemer"
+  },
+  {
+    "team_id": "malone",
+    "team_name": "Malone University",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=malone"
   },
   {
     "team_id": "alice lloyd",
@@ -189,15 +189,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=campbellsville"
   },
   {
-    "team_id": "asbury",
-    "team_name": "Asbury University",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=asbury"
-  },
-  {
     "team_id": "warner",
     "team_name": "Warner University",
     "division": "DI",
@@ -214,6 +205,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=col. of ozarks"
+  },
+  {
+    "team_id": "asbury",
+    "team_name": "Asbury University",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball&year=2026&school=asbury"
   },
   {
     "team_id": "clinton",
@@ -423,15 +423,6 @@
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=trinity college of jacksonville"
   },
   {
-    "team_id": "emmaus university",
-    "team_name": "Emmaus University",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "dual_division": false,
-    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=emmaus university"
-  },
-  {
     "team_id": "trinity bible",
     "team_name": "Trinity Bible College",
     "division": "DII",
@@ -448,6 +439,15 @@
     "season": "2026-27",
     "dual_division": false,
     "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=toccoa falls"
+  },
+  {
+    "team_id": "emmaus university",
+    "team_name": "Emmaus University",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "dual_division": false,
+    "url": "https://thenccaa.org/teamstats.aspx?path=mbball2&year=2026&school=emmaus university"
   },
   {
     "team_id": "ozark christian",

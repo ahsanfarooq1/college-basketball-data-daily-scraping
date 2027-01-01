@@ -68,7 +68,7 @@
     "opp_apg": 29.75,
     "opp_spg": 12.0,
     "opp_bpg": 3.25,
-    "scraped_at": "2026-12-31T15:56:11"
+    "scraped_at": "2027-01-01T09:09:09"
   },
   {
     "team_id": "grace",
@@ -139,7 +139,7 @@
     "opp_apg": 13.46,
     "opp_spg": 8.31,
     "opp_bpg": 2.46,
-    "scraped_at": "2026-12-31T15:56:11"
+    "scraped_at": "2027-01-01T09:09:10"
   },
   {
     "team_id": "lancaster bible",
@@ -210,78 +210,7 @@
     "opp_apg": 13.27,
     "opp_spg": 8.27,
     "opp_bpg": 2.91,
-    "scraped_at": "2026-12-31T15:56:12"
-  },
-  {
-    "team_id": "malone",
-    "team_name": "Malone University",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "record_type": "team_total",
-    "nccaa_team_code": "30137",
-    "overall_record": "7-3-0",
-    "home_record": "4-2-0",
-    "away_record": "3-1-0",
-    "neutral_record": "0-1-0",
-    "conference_record": "2-1-0",
-    "games": 10,
-    "min": 2050,
-    "pts": 906,
-    "fgm": 319,
-    "fga": 665,
-    "fg_pct": 0.48,
-    "fg3m": 105,
-    "fg3a": 286,
-    "fg3_pct": 0.37,
-    "ftm": 163,
-    "fta": 226,
-    "ft_pct": 0.72,
-    "oreb": 160,
-    "dreb": 247,
-    "reb": 407,
-    "ast": 161,
-    "stl": 101,
-    "blk": 28,
-    "to": 149,
-    "pf": 216,
-    "tf": 1,
-    "dq": 7,
-    "deadball_reb": 210,
-    "ppg": 90.6,
-    "rpg": 40.7,
-    "apg": 16.1,
-    "spg": 10.1,
-    "bpg": 2.8,
-    "opp_games": 10,
-    "opp_min": 2050,
-    "opp_pts": 789,
-    "opp_fgm": 263,
-    "opp_fga": 573,
-    "opp_fg_pct": 0.46,
-    "opp_fg3m": 77,
-    "opp_fg3a": 228,
-    "opp_fg3_pct": 0.34,
-    "opp_ftm": 186,
-    "opp_fta": 260,
-    "opp_ft_pct": 0.72,
-    "opp_oreb": 98,
-    "opp_dreb": 220,
-    "opp_reb": 318,
-    "opp_ast": 132,
-    "opp_stl": 81,
-    "opp_blk": 31,
-    "opp_to": 157,
-    "opp_pf": 184,
-    "opp_tf": 0,
-    "opp_dq": 4,
-    "opp_deadball_reb": 331,
-    "opp_ppg": 78.9,
-    "opp_rpg": 31.8,
-    "opp_apg": 13.2,
-    "opp_spg": 8.1,
-    "opp_bpg": 3.1,
-    "scraped_at": "2026-12-31T15:56:12"
+    "scraped_at": "2027-01-01T09:09:10"
   },
   {
     "team_id": "redeemer",
@@ -352,7 +281,78 @@
     "opp_apg": 25.44,
     "opp_spg": 12.11,
     "opp_bpg": 2.89,
-    "scraped_at": "2026-12-31T15:56:13"
+    "scraped_at": "2027-01-01T09:09:11"
+  },
+  {
+    "team_id": "malone",
+    "team_name": "Malone University",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "record_type": "team_total",
+    "nccaa_team_code": "30137",
+    "overall_record": "7-4-0",
+    "home_record": "4-3-0",
+    "away_record": "3-1-0",
+    "neutral_record": "0-1-0",
+    "conference_record": "2-2-0",
+    "games": 11,
+    "min": 2250,
+    "pts": 979,
+    "fgm": 346,
+    "fga": 734,
+    "fg_pct": 0.47,
+    "fg3m": 112,
+    "fg3a": 310,
+    "fg3_pct": 0.36,
+    "ftm": 175,
+    "fta": 239,
+    "ft_pct": 0.73,
+    "oreb": 177,
+    "dreb": 261,
+    "reb": 438,
+    "ast": 172,
+    "stl": 111,
+    "blk": 29,
+    "to": 165,
+    "pf": 234,
+    "tf": 2,
+    "dq": 7,
+    "deadball_reb": 220,
+    "ppg": 89.0,
+    "rpg": 39.82,
+    "apg": 15.64,
+    "spg": 10.09,
+    "bpg": 2.64,
+    "opp_games": 11,
+    "opp_min": 2250,
+    "opp_pts": 888,
+    "opp_fgm": 298,
+    "opp_fga": 629,
+    "opp_fg_pct": 0.47,
+    "opp_fg3m": 90,
+    "opp_fg3a": 250,
+    "opp_fg3_pct": 0.36,
+    "opp_ftm": 202,
+    "opp_fta": 281,
+    "opp_ft_pct": 0.72,
+    "opp_oreb": 106,
+    "opp_dreb": 245,
+    "opp_reb": 351,
+    "opp_ast": 151,
+    "opp_stl": 91,
+    "opp_blk": 35,
+    "opp_to": 171,
+    "opp_pf": 196,
+    "opp_tf": 1,
+    "opp_dq": 4,
+    "opp_deadball_reb": 371,
+    "opp_ppg": 80.73,
+    "opp_rpg": 31.91,
+    "opp_apg": 13.73,
+    "opp_spg": 8.27,
+    "opp_bpg": 3.18,
+    "scraped_at": "2027-01-01T09:09:12"
   },
   {
     "team_id": "alice lloyd",
@@ -423,7 +423,7 @@
     "opp_apg": 19.31,
     "opp_spg": 6.46,
     "opp_bpg": 2.38,
-    "scraped_at": "2026-12-31T15:56:14"
+    "scraped_at": "2027-01-01T09:09:12"
   },
   {
     "team_id": "nelson",
@@ -494,7 +494,7 @@
     "opp_apg": 12.25,
     "opp_spg": 7.92,
     "opp_bpg": 3.17,
-    "scraped_at": "2026-12-31T15:56:14"
+    "scraped_at": "2027-01-01T09:09:13"
   },
   {
     "team_id": "wayland baptist",
@@ -565,7 +565,7 @@
     "opp_apg": 10.44,
     "opp_spg": 5.89,
     "opp_bpg": 3.11,
-    "scraped_at": "2026-12-31T15:56:15"
+    "scraped_at": "2027-01-01T09:09:13"
   },
   {
     "team_id": "kentucky christian",
@@ -636,7 +636,7 @@
     "opp_apg": 14.18,
     "opp_spg": 4.73,
     "opp_bpg": 2.36,
-    "scraped_at": "2026-12-31T15:56:16"
+    "scraped_at": "2027-01-01T09:09:14"
   },
   {
     "team_id": "naic",
@@ -707,7 +707,7 @@
     "opp_apg": 12.36,
     "opp_spg": 8.0,
     "opp_bpg": 2.36,
-    "scraped_at": "2026-12-31T15:56:16"
+    "scraped_at": "2027-01-01T09:09:15"
   },
   {
     "team_id": "mission",
@@ -778,7 +778,7 @@
     "opp_apg": 14.08,
     "opp_spg": 6.77,
     "opp_bpg": 3.31,
-    "scraped_at": "2026-12-31T15:56:17"
+    "scraped_at": "2027-01-01T09:09:15"
   },
   {
     "team_id": "bethel",
@@ -849,7 +849,7 @@
     "opp_apg": 14.07,
     "opp_spg": 6.29,
     "opp_bpg": 3.14,
-    "scraped_at": "2026-12-31T15:56:17"
+    "scraped_at": "2027-01-01T09:09:16"
   },
   {
     "team_id": "cedarville",
@@ -859,68 +859,68 @@
     "season": "2026-27",
     "record_type": "team_total",
     "nccaa_team_code": "30124",
-    "overall_record": "7-4-0",
+    "overall_record": "7-5-0",
     "home_record": "5-2-0",
-    "away_record": "2-2-0",
+    "away_record": "2-3-0",
     "neutral_record": "0-0-0",
-    "conference_record": "1-3-0",
-    "games": 11,
-    "min": 2200,
-    "pts": 901,
-    "fgm": 326,
-    "fga": 650,
+    "conference_record": "1-4-0",
+    "games": 12,
+    "min": 2400,
+    "pts": 965,
+    "fgm": 349,
+    "fga": 703,
     "fg_pct": 0.5,
-    "fg3m": 74,
-    "fg3a": 221,
+    "fg3m": 78,
+    "fg3a": 238,
     "fg3_pct": 0.33,
-    "ftm": 175,
-    "fta": 243,
-    "ft_pct": 0.72,
-    "oreb": 113,
-    "dreb": 292,
-    "reb": 405,
-    "ast": 162,
-    "stl": 81,
-    "blk": 23,
-    "to": 138,
-    "pf": 178,
+    "ftm": 189,
+    "fta": 266,
+    "ft_pct": 0.71,
+    "oreb": 120,
+    "dreb": 308,
+    "reb": 428,
+    "ast": 173,
+    "stl": 87,
+    "blk": 25,
+    "to": 152,
+    "pf": 200,
     "tf": 0,
     "dq": 0,
-    "deadball_reb": 743,
-    "ppg": 81.91,
-    "rpg": 36.82,
-    "apg": 14.73,
-    "spg": 7.36,
-    "bpg": 2.09,
-    "opp_games": 11,
-    "opp_min": 2200,
-    "opp_pts": 836,
-    "opp_fgm": 293,
-    "opp_fga": 671,
+    "deadball_reb": 783,
+    "ppg": 80.42,
+    "rpg": 35.67,
+    "apg": 14.42,
+    "spg": 7.25,
+    "bpg": 2.08,
+    "opp_games": 12,
+    "opp_min": 2400,
+    "opp_pts": 928,
+    "opp_fgm": 326,
+    "opp_fga": 734,
     "opp_fg_pct": 0.44,
-    "opp_fg3m": 97,
-    "opp_fg3a": 254,
-    "opp_fg3_pct": 0.38,
-    "opp_ftm": 153,
-    "opp_fta": 201,
-    "opp_ft_pct": 0.76,
-    "opp_oreb": 111,
-    "opp_dreb": 252,
-    "opp_reb": 363,
-    "opp_ast": 145,
-    "opp_stl": 85,
-    "opp_blk": 29,
-    "opp_to": 138,
-    "opp_pf": 201,
-    "opp_tf": 3,
+    "opp_fg3m": 102,
+    "opp_fg3a": 273,
+    "opp_fg3_pct": 0.37,
+    "opp_ftm": 174,
+    "opp_fta": 227,
+    "opp_ft_pct": 0.77,
+    "opp_oreb": 127,
+    "opp_dreb": 280,
+    "opp_reb": 407,
+    "opp_ast": 158,
+    "opp_stl": 90,
+    "opp_blk": 32,
+    "opp_to": 148,
+    "opp_pf": 219,
+    "opp_tf": 5,
     "opp_dq": 0,
-    "opp_deadball_reb": 656,
-    "opp_ppg": 76.0,
-    "opp_rpg": 33.0,
-    "opp_apg": 13.18,
-    "opp_spg": 7.73,
-    "opp_bpg": 2.64,
-    "scraped_at": "2026-12-31T15:56:18"
+    "opp_deadball_reb": 686,
+    "opp_ppg": 77.33,
+    "opp_rpg": 33.92,
+    "opp_apg": 13.17,
+    "opp_spg": 7.5,
+    "opp_bpg": 2.67,
+    "scraped_at": "2027-01-01T09:09:17"
   },
   {
     "team_id": "champion christian",
@@ -991,7 +991,7 @@
     "opp_apg": 14.0,
     "opp_spg": 10.2,
     "opp_bpg": 2.8,
-    "scraped_at": "2026-12-31T15:56:19"
+    "scraped_at": "2027-01-01T09:09:17"
   },
   {
     "team_id": "justice",
@@ -1062,7 +1062,7 @@
     "opp_apg": 16.92,
     "opp_spg": 7.75,
     "opp_bpg": 4.42,
-    "scraped_at": "2026-12-31T15:56:19"
+    "scraped_at": "2027-01-01T09:09:18"
   },
   {
     "team_id": "sterling",
@@ -1133,7 +1133,7 @@
     "opp_apg": 12.0,
     "opp_spg": 7.75,
     "opp_bpg": 2.25,
-    "scraped_at": "2026-12-31T15:56:20"
+    "scraped_at": "2027-01-01T09:09:18"
   },
   {
     "team_id": "mid-america christian",
@@ -1204,7 +1204,7 @@
     "opp_apg": 10.62,
     "opp_spg": 7.0,
     "opp_bpg": 2.54,
-    "scraped_at": "2026-12-31T15:56:20"
+    "scraped_at": "2027-01-01T09:09:19"
   },
   {
     "team_id": "columbia international",
@@ -1275,7 +1275,7 @@
     "opp_apg": 9.08,
     "opp_spg": 8.42,
     "opp_bpg": 2.75,
-    "scraped_at": "2026-12-31T15:56:21"
+    "scraped_at": "2027-01-01T09:09:20"
   },
   {
     "team_id": "ouaz",
@@ -1346,7 +1346,7 @@
     "opp_apg": 13.0,
     "opp_spg": 6.82,
     "opp_bpg": 2.18,
-    "scraped_at": "2026-12-31T15:56:22"
+    "scraped_at": "2027-01-01T09:09:20"
   },
   {
     "team_id": "azusa pacific",
@@ -1417,7 +1417,7 @@
     "opp_apg": 10.0,
     "opp_spg": 6.64,
     "opp_bpg": 1.64,
-    "scraped_at": "2026-12-31T15:56:22"
+    "scraped_at": "2027-01-01T09:09:21"
   },
   {
     "team_id": "campbellsville",
@@ -1488,78 +1488,7 @@
     "opp_apg": 12.73,
     "opp_spg": 6.07,
     "opp_bpg": 2.13,
-    "scraped_at": "2026-12-31T15:56:23"
-  },
-  {
-    "team_id": "asbury",
-    "team_name": "Asbury University",
-    "division": "DI",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "record_type": "team_total",
-    "nccaa_team_code": "30243",
-    "overall_record": "8-4-0",
-    "home_record": "3-3-0",
-    "away_record": "5-1-0",
-    "neutral_record": "0-0-0",
-    "conference_record": "0-0-0",
-    "games": 12,
-    "min": 2400,
-    "pts": 908,
-    "fgm": 318,
-    "fga": 733,
-    "fg_pct": 0.43,
-    "fg3m": 122,
-    "fg3a": 363,
-    "fg3_pct": 0.34,
-    "ftm": 150,
-    "fta": 210,
-    "ft_pct": 0.71,
-    "oreb": 111,
-    "dreb": 282,
-    "reb": 393,
-    "ast": 166,
-    "stl": 117,
-    "blk": 33,
-    "to": 132,
-    "pf": 188,
-    "tf": 2,
-    "dq": 1,
-    "deadball_reb": 504,
-    "ppg": 75.67,
-    "rpg": 32.75,
-    "apg": 13.83,
-    "spg": 9.75,
-    "bpg": 2.75,
-    "opp_games": 12,
-    "opp_min": 2400,
-    "opp_pts": 815,
-    "opp_fgm": 300,
-    "opp_fga": 670,
-    "opp_fg_pct": 0.45,
-    "opp_fg3m": 79,
-    "opp_fg3a": 248,
-    "opp_fg3_pct": 0.32,
-    "opp_ftm": 136,
-    "opp_fta": 203,
-    "opp_ft_pct": 0.67,
-    "opp_oreb": 92,
-    "opp_dreb": 287,
-    "opp_reb": 379,
-    "opp_ast": 174,
-    "opp_stl": 73,
-    "opp_blk": 16,
-    "opp_to": 186,
-    "opp_pf": 191,
-    "opp_tf": 1,
-    "opp_dq": 3,
-    "opp_deadball_reb": 567,
-    "opp_ppg": 67.92,
-    "opp_rpg": 31.58,
-    "opp_apg": 14.5,
-    "opp_spg": 6.08,
-    "opp_bpg": 1.33,
-    "scraped_at": "2026-12-31T15:56:24"
+    "scraped_at": "2027-01-01T09:09:22"
   },
   {
     "team_id": "warner",
@@ -1630,7 +1559,7 @@
     "opp_apg": 11.0,
     "opp_spg": 7.57,
     "opp_bpg": 4.14,
-    "scraped_at": "2026-12-31T15:56:24"
+    "scraped_at": "2027-01-01T09:09:22"
   },
   {
     "team_id": "col. of ozarks",
@@ -1701,7 +1630,78 @@
     "opp_apg": 12.64,
     "opp_spg": 10.27,
     "opp_bpg": 2.91,
-    "scraped_at": "2026-12-31T15:56:25"
+    "scraped_at": "2027-01-01T09:09:23"
+  },
+  {
+    "team_id": "asbury",
+    "team_name": "Asbury University",
+    "division": "DI",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "record_type": "team_total",
+    "nccaa_team_code": "30243",
+    "overall_record": "8-5-0",
+    "home_record": "3-3-0",
+    "away_record": "5-2-0",
+    "neutral_record": "0-0-0",
+    "conference_record": "0-0-0",
+    "games": 13,
+    "min": 2600,
+    "pts": 964,
+    "fgm": 335,
+    "fga": 790,
+    "fg_pct": 0.42,
+    "fg3m": 129,
+    "fg3a": 391,
+    "fg3_pct": 0.33,
+    "ftm": 165,
+    "fta": 230,
+    "ft_pct": 0.72,
+    "oreb": 119,
+    "dreb": 307,
+    "reb": 426,
+    "ast": 177,
+    "stl": 124,
+    "blk": 39,
+    "to": 142,
+    "pf": 203,
+    "tf": 2,
+    "dq": 2,
+    "deadball_reb": 575,
+    "ppg": 74.15,
+    "rpg": 32.77,
+    "apg": 13.62,
+    "spg": 9.54,
+    "bpg": 3.0,
+    "opp_games": 13,
+    "opp_min": 2600,
+    "opp_pts": 880,
+    "opp_fgm": 327,
+    "opp_fga": 728,
+    "opp_fg_pct": 0.45,
+    "opp_fg3m": 84,
+    "opp_fg3a": 261,
+    "opp_fg3_pct": 0.32,
+    "opp_ftm": 142,
+    "opp_fta": 218,
+    "opp_ft_pct": 0.65,
+    "opp_oreb": 105,
+    "opp_dreb": 320,
+    "opp_reb": 425,
+    "opp_ast": 190,
+    "opp_stl": 79,
+    "opp_blk": 16,
+    "opp_to": 200,
+    "opp_pf": 206,
+    "opp_tf": 1,
+    "opp_dq": 3,
+    "opp_deadball_reb": 640,
+    "opp_ppg": 67.69,
+    "opp_rpg": 32.69,
+    "opp_apg": 14.62,
+    "opp_spg": 6.08,
+    "opp_bpg": 1.23,
+    "scraped_at": "2027-01-01T09:09:23"
   },
   {
     "team_id": "clinton",
@@ -1772,7 +1772,7 @@
     "opp_apg": 14.11,
     "opp_spg": 8.33,
     "opp_bpg": 2.78,
-    "scraped_at": "2026-12-31T15:56:25"
+    "scraped_at": "2027-01-01T09:09:24"
   },
   {
     "team_id": "judson",
@@ -1843,7 +1843,7 @@
     "opp_apg": 17.23,
     "opp_spg": 9.23,
     "opp_bpg": 2.54,
-    "scraped_at": "2026-12-31T15:56:26"
+    "scraped_at": "2027-01-01T09:09:25"
   },
   {
     "team_id": "fort lauderdale",
@@ -1914,7 +1914,7 @@
     "opp_apg": 20.0,
     "opp_spg": 10.33,
     "opp_bpg": 3.58,
-    "scraped_at": "2026-12-31T15:56:27"
+    "scraped_at": "2027-01-01T09:09:25"
   },
   {
     "team_id": "southwestern christian",
@@ -1985,7 +1985,7 @@
     "opp_apg": 11.31,
     "opp_spg": 6.92,
     "opp_bpg": 2.69,
-    "scraped_at": "2026-12-31T15:56:27"
+    "scraped_at": "2027-01-01T09:09:26"
   },
   {
     "team_id": "houghton",
@@ -2056,7 +2056,7 @@
     "opp_apg": 12.56,
     "opp_spg": 10.67,
     "opp_bpg": 4.11,
-    "scraped_at": "2026-12-31T15:56:28"
+    "scraped_at": "2027-01-01T09:09:27"
   },
   {
     "team_id": "ohio christian",
@@ -2093,7 +2093,7 @@
     "pf": 163,
     "tf": 1,
     "dq": 0,
-    "deadball_reb": 338,
+    "deadball_reb": 391,
     "ppg": 71.73,
     "rpg": 29.82,
     "apg": 11.09,
@@ -2121,13 +2121,13 @@
     "opp_pf": 174,
     "opp_tf": 1,
     "opp_dq": 2,
-    "opp_deadball_reb": 248,
+    "opp_deadball_reb": 279,
     "opp_ppg": 89.45,
     "opp_rpg": 44.36,
     "opp_apg": 19.09,
     "opp_spg": 5.55,
     "opp_bpg": 2.0,
-    "scraped_at": "2026-12-31T15:56:29"
+    "scraped_at": "2027-01-01T09:09:27"
   },
   {
     "team_id": "kansas christian",
@@ -2198,7 +2198,7 @@
     "opp_apg": 18.78,
     "opp_spg": 8.22,
     "opp_bpg": 3.56,
-    "scraped_at": "2026-12-31T15:56:29"
+    "scraped_at": "2027-01-01T09:09:28"
   },
   {
     "team_id": "central christian (kan.)",
@@ -2269,7 +2269,7 @@
     "opp_apg": 11.31,
     "opp_spg": 6.15,
     "opp_bpg": 1.69,
-    "scraped_at": "2026-12-31T15:56:30"
+    "scraped_at": "2027-01-01T09:09:28"
   },
   {
     "team_id": "northwestern",
@@ -2340,7 +2340,7 @@
     "opp_apg": 13.0,
     "opp_spg": 6.82,
     "opp_bpg": 2.91,
-    "scraped_at": "2026-12-31T15:56:30"
+    "scraped_at": "2027-01-01T09:09:29"
   },
   {
     "team_id": "roberts wesleyan",
@@ -2411,7 +2411,7 @@
     "opp_apg": 15.88,
     "opp_spg": 9.25,
     "opp_bpg": 5.0,
-    "scraped_at": "2026-12-31T15:56:31"
+    "scraped_at": "2027-01-01T09:09:30"
   },
   {
     "team_id": "paine",
@@ -2482,7 +2482,7 @@
     "opp_apg": 16.6,
     "opp_spg": 7.0,
     "opp_bpg": 3.5,
-    "scraped_at": "2026-12-31T15:56:32"
+    "scraped_at": "2027-01-01T09:09:30"
   },
   {
     "team_id": "ecclesia",
@@ -2553,7 +2553,7 @@
     "opp_apg": 21.13,
     "opp_spg": 10.47,
     "opp_bpg": 3.67,
-    "scraped_at": "2026-12-31T15:56:32"
+    "scraped_at": "2027-01-01T09:09:31"
   },
   {
     "team_id": "virginia lynchburg",
@@ -2624,7 +2624,7 @@
     "opp_apg": 30.88,
     "opp_spg": 9.35,
     "opp_bpg": 5.0,
-    "scraped_at": "2026-12-31T15:56:33"
+    "scraped_at": "2027-01-01T09:09:31"
   },
   {
     "team_id": "bethesda",
@@ -2695,7 +2695,7 @@
     "opp_apg": 19.18,
     "opp_spg": 8.82,
     "opp_bpg": 2.71,
-    "scraped_at": "2026-12-31T15:56:34"
+    "scraped_at": "2027-01-01T09:09:32"
   },
   {
     "team_id": "bob jones",
@@ -2766,7 +2766,7 @@
     "opp_apg": 13.11,
     "opp_spg": 7.56,
     "opp_bpg": 1.33,
-    "scraped_at": "2026-12-31T15:56:35"
+    "scraped_at": "2027-01-01T09:09:34"
   },
   {
     "team_id": "spurgeon",
@@ -2837,7 +2837,7 @@
     "opp_apg": 17.64,
     "opp_spg": 13.91,
     "opp_bpg": 4.36,
-    "scraped_at": "2026-12-31T15:56:36"
+    "scraped_at": "2027-01-01T09:09:34"
   },
   {
     "team_id": "faith baptist bible",
@@ -2908,7 +2908,7 @@
     "opp_apg": 13.25,
     "opp_spg": 8.67,
     "opp_bpg": 2.75,
-    "scraped_at": "2026-12-31T15:56:37"
+    "scraped_at": "2027-01-01T09:09:35"
   },
   {
     "team_id": "manhattan christian",
@@ -2979,7 +2979,7 @@
     "opp_apg": 13.33,
     "opp_spg": 7.5,
     "opp_bpg": 2.25,
-    "scraped_at": "2026-12-31T15:56:37"
+    "scraped_at": "2027-01-01T09:09:36"
   },
   {
     "team_id": "buf",
@@ -3050,7 +3050,7 @@
     "opp_apg": 21.29,
     "opp_spg": 11.71,
     "opp_bpg": 3.71,
-    "scraped_at": "2026-12-31T15:56:38"
+    "scraped_at": "2027-01-01T09:09:36"
   },
   {
     "team_id": "great lakes christian",
@@ -3121,7 +3121,7 @@
     "opp_apg": 18.17,
     "opp_spg": 7.5,
     "opp_bpg": 3.33,
-    "scraped_at": "2026-12-31T15:56:38"
+    "scraped_at": "2027-01-01T09:09:37"
   },
   {
     "team_id": "pensacola christian",
@@ -3192,7 +3192,7 @@
     "opp_apg": 10.56,
     "opp_spg": 9.33,
     "opp_bpg": 1.89,
-    "scraped_at": "2026-12-31T15:56:39"
+    "scraped_at": "2027-01-01T09:09:38"
   },
   {
     "team_id": "randall",
@@ -3263,7 +3263,7 @@
     "opp_apg": 11.56,
     "opp_spg": 9.11,
     "opp_bpg": 2.44,
-    "scraped_at": "2026-12-31T15:56:40"
+    "scraped_at": "2027-01-01T09:09:38"
   },
   {
     "team_id": "trinity college of jacksonville",
@@ -3334,78 +3334,7 @@
     "opp_apg": 14.78,
     "opp_spg": 8.67,
     "opp_bpg": 4.11,
-    "scraped_at": "2026-12-31T15:56:40"
-  },
-  {
-    "team_id": "emmaus university",
-    "team_name": "Emmaus University",
-    "division": "DII",
-    "sport": "mbkb",
-    "season": "2026-27",
-    "record_type": "team_total",
-    "nccaa_team_code": "506096",
-    "overall_record": "4-7-0",
-    "home_record": "1-3-0",
-    "away_record": "3-4-0",
-    "neutral_record": "1-0-0",
-    "conference_record": "1-1-0",
-    "games": 11,
-    "min": 2204,
-    "pts": 868,
-    "fgm": 327,
-    "fga": 727,
-    "fg_pct": 0.45,
-    "fg3m": 81,
-    "fg3a": 262,
-    "fg3_pct": 0.31,
-    "ftm": 133,
-    "fta": 190,
-    "ft_pct": 0.7,
-    "oreb": 124,
-    "dreb": 284,
-    "reb": 408,
-    "ast": 169,
-    "stl": 120,
-    "blk": 29,
-    "to": 190,
-    "pf": 193,
-    "tf": 1,
-    "dq": 2,
-    "deadball_reb": 620,
-    "ppg": 78.91,
-    "rpg": 37.09,
-    "apg": 15.36,
-    "spg": 10.91,
-    "bpg": 2.64,
-    "opp_games": 11,
-    "opp_min": 2199,
-    "opp_pts": 830,
-    "opp_fgm": 306,
-    "opp_fga": 769,
-    "opp_fg_pct": 0.4,
-    "opp_fg3m": 77,
-    "opp_fg3a": 270,
-    "opp_fg3_pct": 0.29,
-    "opp_ftm": 141,
-    "opp_fta": 210,
-    "opp_ft_pct": 0.67,
-    "opp_oreb": 162,
-    "opp_dreb": 260,
-    "opp_reb": 422,
-    "opp_ast": 179,
-    "opp_stl": 121,
-    "opp_blk": 31,
-    "opp_to": 184,
-    "opp_pf": 157,
-    "opp_tf": 2,
-    "opp_dq": 0,
-    "opp_deadball_reb": 895,
-    "opp_ppg": 75.45,
-    "opp_rpg": 38.36,
-    "opp_apg": 16.27,
-    "opp_spg": 11.0,
-    "opp_bpg": 2.82,
-    "scraped_at": "2026-12-31T15:56:41"
+    "scraped_at": "2027-01-01T09:09:39"
   },
   {
     "team_id": "trinity bible",
@@ -3476,7 +3405,7 @@
     "opp_apg": 17.89,
     "opp_spg": 9.44,
     "opp_bpg": 1.56,
-    "scraped_at": "2026-12-31T15:56:42"
+    "scraped_at": "2027-01-01T09:09:39"
   },
   {
     "team_id": "toccoa falls",
@@ -3547,7 +3476,78 @@
     "opp_apg": 17.33,
     "opp_spg": 7.25,
     "opp_bpg": 2.25,
-    "scraped_at": "2026-12-31T15:56:42"
+    "scraped_at": "2027-01-01T09:09:40"
+  },
+  {
+    "team_id": "emmaus university",
+    "team_name": "Emmaus University",
+    "division": "DII",
+    "sport": "mbkb",
+    "season": "2026-27",
+    "record_type": "team_total",
+    "nccaa_team_code": "506096",
+    "overall_record": "4-8-0",
+    "home_record": "1-3-0",
+    "away_record": "3-5-0",
+    "neutral_record": "1-0-0",
+    "conference_record": "1-1-0",
+    "games": 12,
+    "min": 2404,
+    "pts": 943,
+    "fgm": 353,
+    "fga": 790,
+    "fg_pct": 0.45,
+    "fg3m": 89,
+    "fg3a": 291,
+    "fg3_pct": 0.31,
+    "ftm": 148,
+    "fta": 218,
+    "ft_pct": 0.68,
+    "oreb": 133,
+    "dreb": 307,
+    "reb": 440,
+    "ast": 183,
+    "stl": 137,
+    "blk": 32,
+    "to": 212,
+    "pf": 210,
+    "tf": 1,
+    "dq": 2,
+    "deadball_reb": 720,
+    "ppg": 78.58,
+    "rpg": 36.67,
+    "apg": 15.25,
+    "spg": 11.42,
+    "bpg": 2.67,
+    "opp_games": 12,
+    "opp_min": 2399,
+    "opp_pts": 922,
+    "opp_fgm": 343,
+    "opp_fga": 838,
+    "opp_fg_pct": 0.41,
+    "opp_fg3m": 83,
+    "opp_fg3a": 292,
+    "opp_fg3_pct": 0.28,
+    "opp_ftm": 153,
+    "opp_fta": 228,
+    "opp_ft_pct": 0.67,
+    "opp_oreb": 172,
+    "opp_dreb": 290,
+    "opp_reb": 462,
+    "opp_ast": 192,
+    "opp_stl": 134,
+    "opp_blk": 32,
+    "opp_to": 205,
+    "opp_pf": 177,
+    "opp_tf": 3,
+    "opp_dq": 1,
+    "opp_deadball_reb": 946,
+    "opp_ppg": 76.83,
+    "opp_rpg": 38.5,
+    "opp_apg": 16.0,
+    "opp_spg": 11.17,
+    "opp_bpg": 2.67,
+    "scraped_at": "2027-01-01T09:09:41"
   },
   {
     "team_id": "ozark christian",
@@ -3618,7 +3618,7 @@
     "opp_apg": 17.44,
     "opp_spg": 9.44,
     "opp_bpg": 2.33,
-    "scraped_at": "2026-12-31T15:56:43"
+    "scraped_at": "2027-01-01T09:09:41"
   },
   {
     "team_id": "welch",
@@ -3689,7 +3689,7 @@
     "opp_apg": 17.17,
     "opp_spg": 8.17,
     "opp_bpg": 2.5,
-    "scraped_at": "2026-12-31T15:56:43"
+    "scraped_at": "2027-01-01T09:09:42"
   },
   {
     "team_id": "dallas christian",
@@ -3760,7 +3760,7 @@
     "opp_apg": 13.5,
     "opp_spg": 9.0,
     "opp_bpg": 3.67,
-    "scraped_at": "2026-12-31T15:56:44"
+    "scraped_at": "2027-01-01T09:09:42"
   },
   {
     "team_id": "central bible university",
@@ -3831,7 +3831,7 @@
     "opp_apg": 11.89,
     "opp_spg": 8.44,
     "opp_bpg": 2.0,
-    "scraped_at": "2026-12-31T15:56:45"
+    "scraped_at": "2027-01-01T09:09:43"
   },
   {
     "team_id": "boyce",
@@ -3902,7 +3902,7 @@
     "opp_apg": 14.08,
     "opp_spg": 7.83,
     "opp_bpg": 2.42,
-    "scraped_at": "2026-12-31T15:56:45"
+    "scraped_at": "2027-01-01T09:09:44"
   },
   {
     "team_id": "west coast baptist",
@@ -3973,7 +3973,7 @@
     "opp_apg": 16.71,
     "opp_spg": 8.71,
     "opp_bpg": 2.86,
-    "scraped_at": "2026-12-31T15:56:46"
+    "scraped_at": "2027-01-01T09:09:44"
   },
   {
     "team_id": "grace christian",
@@ -4044,7 +4044,7 @@
     "opp_apg": 13.89,
     "opp_spg": 8.33,
     "opp_bpg": 3.11,
-    "scraped_at": "2026-12-31T15:56:46"
+    "scraped_at": "2027-01-01T09:09:45"
   },
   {
     "team_id": "cbs - houston",
@@ -4115,7 +4115,7 @@
     "opp_apg": 17.92,
     "opp_spg": 8.08,
     "opp_bpg": 3.15,
-    "scraped_at": "2026-12-31T15:56:47"
+    "scraped_at": "2027-01-01T09:09:45"
   },
   {
     "team_id": "crown",
@@ -4186,7 +4186,7 @@
     "opp_apg": 13.2,
     "opp_spg": 7.2,
     "opp_bpg": 2.9,
-    "scraped_at": "2026-12-31T15:56:48"
+    "scraped_at": "2027-01-01T09:09:46"
   },
   {
     "team_id": "kuyper",
@@ -4257,7 +4257,7 @@
     "opp_apg": 16.5,
     "opp_spg": 7.75,
     "opp_bpg": 3.17,
-    "scraped_at": "2026-12-31T15:56:48"
+    "scraped_at": "2027-01-01T09:09:47"
   },
   {
     "team_id": "union adventist university",
@@ -4328,7 +4328,7 @@
     "opp_apg": 17.89,
     "opp_spg": 10.89,
     "opp_bpg": 2.44,
-    "scraped_at": "2026-12-31T15:56:49"
+    "scraped_at": "2027-01-01T09:09:47"
   },
   {
     "team_id": "moody bible",
@@ -4399,7 +4399,7 @@
     "opp_apg": 21.0,
     "opp_spg": 10.0,
     "opp_bpg": 2.83,
-    "scraped_at": "2026-12-31T15:56:49"
+    "scraped_at": "2027-01-01T09:09:48"
   },
   {
     "team_id": "arlington baptist",
@@ -4470,7 +4470,7 @@
     "opp_apg": 17.27,
     "opp_spg": 11.27,
     "opp_bpg": 5.55,
-    "scraped_at": "2026-12-31T15:56:50"
+    "scraped_at": "2027-01-01T09:09:48"
   },
   {
     "team_id": "barclay",
@@ -4541,7 +4541,7 @@
     "opp_apg": 14.43,
     "opp_spg": 14.0,
     "opp_bpg": 1.71,
-    "scraped_at": "2026-12-31T15:56:51"
+    "scraped_at": "2027-01-01T09:09:49"
   },
   {
     "team_id": "simmons ky",
@@ -4612,7 +4612,7 @@
     "opp_apg": 16.5,
     "opp_spg": 9.42,
     "opp_bpg": 3.0,
-    "scraped_at": "2026-12-31T15:56:51"
+    "scraped_at": "2027-01-01T09:09:50"
   },
   {
     "team_id": "calvary",
@@ -4683,7 +4683,7 @@
     "opp_apg": 13.6,
     "opp_spg": 7.0,
     "opp_bpg": 3.4,
-    "scraped_at": "2026-12-31T15:56:52"
+    "scraped_at": "2027-01-01T09:09:50"
   },
   {
     "team_id": "southwestern adventist",
@@ -4754,7 +4754,7 @@
     "opp_apg": 14.23,
     "opp_spg": 8.15,
     "opp_bpg": 3.38,
-    "scraped_at": "2026-12-31T15:56:53"
+    "scraped_at": "2027-01-01T09:09:51"
   },
   {
     "team_id": "carolina christian",
@@ -4825,7 +4825,7 @@
     "opp_apg": 11.3,
     "opp_spg": 5.7,
     "opp_bpg": 1.2,
-    "scraped_at": "2026-12-31T15:56:53"
+    "scraped_at": "2027-01-01T09:09:51"
   },
   {
     "team_id": "appalachian bible",
@@ -4896,7 +4896,7 @@
     "opp_apg": 18.5,
     "opp_spg": 10.17,
     "opp_bpg": 2.5,
-    "scraped_at": "2026-12-31T15:56:54"
+    "scraped_at": "2027-01-01T09:09:52"
   },
   {
     "team_id": "north central",
@@ -4967,7 +4967,7 @@
     "opp_apg": 15.25,
     "opp_spg": 8.5,
     "opp_bpg": 3.08,
-    "scraped_at": "2026-12-31T15:56:54"
+    "scraped_at": "2027-01-01T09:09:53"
   },
   {
     "team_id": "oak hills christian",
@@ -5038,7 +5038,7 @@
     "opp_apg": 20.25,
     "opp_spg": 7.38,
     "opp_bpg": 2.0,
-    "scraped_at": "2026-12-31T15:56:55"
+    "scraped_at": "2027-01-01T09:09:53"
   },
   {
     "team_id": "southeastern baptist",
@@ -5109,7 +5109,7 @@
     "opp_apg": 23.14,
     "opp_spg": 16.29,
     "opp_bpg": 3.86,
-    "scraped_at": "2026-12-31T15:56:56"
+    "scraped_at": "2027-01-01T09:09:54"
   },
   {
     "team_id": "maranatha baptist",
@@ -5180,7 +5180,7 @@
     "opp_apg": 16.78,
     "opp_spg": 14.33,
     "opp_bpg": 3.0,
-    "scraped_at": "2026-12-31T15:56:56"
+    "scraped_at": "2027-01-01T09:09:54"
   },
   {
     "team_id": "selma",
@@ -5251,7 +5251,7 @@
     "opp_apg": 27.13,
     "opp_spg": 11.5,
     "opp_bpg": 3.25,
-    "scraped_at": "2026-12-31T15:56:57"
+    "scraped_at": "2027-01-01T09:09:55"
   },
   {
     "team_id": "azusa pacific",
@@ -5322,7 +5322,7 @@
     "opp_apg": 0.0,
     "opp_spg": 0.0,
     "opp_bpg": 0.0,
-    "scraped_at": "2026-12-31T15:56:57"
+    "scraped_at": "2027-01-01T09:09:56"
   },
   {
     "team_id": "sterling",
@@ -5393,6 +5393,6 @@
     "opp_apg": 0.0,
     "opp_spg": 0.0,
     "opp_bpg": 0.0,
-    "scraped_at": "2026-12-31T15:56:58"
+    "scraped_at": "2027-01-01T09:09:56"
   }
 ]
